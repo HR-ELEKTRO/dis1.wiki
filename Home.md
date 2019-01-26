@@ -1,42 +1,34 @@
-# Welcome
+# DIS10 - Digitale Systemen 1
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om aanvullend studiemateriaal voor de cursus "DIS10 - Digitale Systemen 1" te verspreiden.
 
-## Wiki features
+De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/dis10/issues) aan.
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
+## Cursushandleiding
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+- [Cursushandleiding\_DIS10.pdf](Cursushandleiding/Cursushandleiding_DIS10.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding\_DIS10\_ebook.pdf](Cursushandleiding/Cursushandleiding_DIS10_ebook.pdf) om online te bekijken.
 
-Go ahead and try:
+## Presentaties
 
-```
-$ git clone https://bitbucket.org/HR_ELEKTRO/dis10.git/wiki
-```
+De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+|Powerpoint|PDF|Opmerking|
+|---|---|---|
+|DIS10\_week1.pptx | DIS10\_week1.pdf |           |
+| DIS10\_week2.pptx | DIS10\_week2.pdf |           |
+| DIS10\_week3.pptx | DIS10\_week3.pdf |           |
+| DIS10\_week5.pptx | DIS10\_week5.pdf |           |
+| DIS10\_week6.pptx | DIS10\_week6.pdf |           |
+| DIS10\_week8.pptx | DIS10\_week8.pdf |           |
 
-## Syntax highlighting
+## Practicumopdrachten
 
+In kwartaal 3 zijn er twee practicumopdrachten:
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
+- DIS10_opdracht_week4.pdf
+- DIS10_opdracht_week7.pdf
 
-[Pygments]: http://pygments.org/
+## Extra studiemateriaal
 
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+- ...
