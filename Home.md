@@ -30,4 +30,4 @@ In kwartaal 3 zijn er twee practicumopdrachten:
 - DIS10_opdracht_week7.pdf
 
 ## Extra studiemateriaal
-- [Presentatie\_Uitwerkingen\_WK1] (Presentaties/Presentatie_Uitwerkingen_WK1.pdf)
+- [Presentatie\_Uitwerkingen\_WK1.pdf] (Presentaties/Presentatie_Uitwerkingen_WK1.pdf)
