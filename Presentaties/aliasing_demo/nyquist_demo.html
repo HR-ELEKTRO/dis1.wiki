@@ -1,0 +1,221 @@
+
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html><head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+   <!--
+This HTML was auto-generated from MATLAB code.
+To make changes, update the MATLAB code and republish this document.
+      --><title>DEMO: Frequency domain / Effects of aliasing</title><meta name="generator" content="MATLAB 9.0"><link rel="schema.DC" href="http://purl.org/dc/elements/1.1/"><meta name="DC.date" content="2017-05-08"><meta name="DC.source" content="nyquist_demo.m"><style type="text/css">
+html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,font,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}body{line-height:1}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:before,blockquote:after,q:before,q:after{content:'';content:none}:focus{outine:0}ins{text-decoration:none}del{text-decoration:line-through}table{border-collapse:collapse;border-spacing:0}
+
+html { min-height:100%; margin-bottom:1px; }
+html body { height:100%; margin:0px; font-family:Arial, Helvetica, sans-serif; font-size:10px; color:#000; line-height:140%; background:#fff none; overflow-y:scroll; }
+html body td { vertical-align:top; text-align:left; }
+
+h1 { padding:0px; margin:0px 0px 25px; font-family:Arial, Helvetica, sans-serif; font-size:1.5em; color:#d55000; line-height:100%; font-weight:normal; }
+h2 { padding:0px; margin:0px 0px 8px; font-family:Arial, Helvetica, sans-serif; font-size:1.2em; color:#000; font-weight:bold; line-height:140%; border-bottom:1px solid #d6d4d4; display:block; }
+h3 { padding:0px; margin:0px 0px 5px; font-family:Arial, Helvetica, sans-serif; font-size:1.1em; color:#000; font-weight:bold; line-height:140%; }
+
+a { color:#005fce; text-decoration:none; }
+a:hover { color:#005fce; text-decoration:underline; }
+a:visited { color:#004aa0; text-decoration:none; }
+
+p { padding:0px; margin:0px 0px 20px; }
+img { padding:0px; margin:0px 0px 20px; border:none; }
+p img, pre img, tt img, li img, h1 img, h2 img { margin-bottom:0px; } 
+
+ul { padding:0px; margin:0px 0px 20px 23px; list-style:square; }
+ul li { padding:0px; margin:0px 0px 7px 0px; }
+ul li ul { padding:5px 0px 0px; margin:0px 0px 7px 23px; }
+ul li ol li { list-style:decimal; }
+ol { padding:0px; margin:0px 0px 20px 0px; list-style:decimal; }
+ol li { padding:0px; margin:0px 0px 7px 23px; list-style-type:decimal; }
+ol li ol { padding:5px 0px 0px; margin:0px 0px 7px 0px; }
+ol li ol li { list-style-type:lower-alpha; }
+ol li ul { padding-top:7px; }
+ol li ul li { list-style:square; }
+
+.content { font-size:1.2em; line-height:140%; padding: 20px; }
+
+pre, code { font-size:12px; }
+tt { font-size: 1.2em; }
+pre { margin:0px 0px 20px; }
+pre.codeinput { padding:10px; border:1px solid #d3d3d3; background:#f7f7f7; }
+pre.codeoutput { padding:10px 11px; margin:0px 0px 20px; color:#4c4c4c; }
+pre.error { color:red; }
+
+@media print { pre.codeinput, pre.codeoutput { word-wrap:break-word; width:100%; } }
+
+span.keyword { color:#0000FF }
+span.comment { color:#228B22 }
+span.string { color:#A020F0 }
+span.untermstring { color:#B20000 }
+span.syscmd { color:#B28C00 }
+
+.footer { width:auto; padding:10px 0px; margin:25px 0px 0px; border-top:1px dotted #878787; font-size:0.8em; line-height:140%; font-style:italic; color:#878787; text-align:left; float:none; }
+.footer p { margin:0px; }
+.footer a { color:#878787; }
+.footer a:hover { color:#878787; text-decoration:underline; }
+.footer a:visited { color:#878787; }
+
+table th { padding:7px 5px; text-align:left; vertical-align:middle; border: 1px solid #d6d4d4; font-weight:bold; }
+table td { padding:7px 5px; text-align:left; vertical-align:top; border:1px solid #d6d4d4; }
+
+
+
+
+
+  </style></head><body><div class="content"><h1>DEMO: Frequency domain / Effects of aliasing</h1><!--introduction--><!--/introduction--><h2>Contents</h2><div><ul><li><a href="#1">Read the audio file</a></li><li><a href="#4">Plot the frequency spectrum</a></li><li><a href="#6">A small synthesizer</a></li><li><a href="#9">Choosing a lower sampling frequency</a></li></ul></div><h2>Read the audio file<a name="1"></a></h2><p>For this <b>demo</b> , we'll use the first few seconds of the song "Short Skirt, Long Jacket" by Cake. Let's start by opening up the audio file, to get a sampled signal of it in Matlab.</p><pre class="codeinput">filename = <span class="string">'shortskirt.m4a'</span>;
+[y,Fs] = audioread(filename);
+</pre><p>The variable <i>y</i> is a matrix of samples in which the two columns represent both stereo channels. The variable <i>Fs</i> contains the sampling frequency:</p><pre class="codeinput">Fs
+</pre><pre class="codeoutput">
+Fs =
+
+       44100
+
+</pre><p>For demo purposes, we only need the first 10 seconds of this song, i.e. the first 10*Fs samples</p><pre class="codeinput">y = y(1:10*Fs,:);
+</pre><h2>Plot the frequency spectrum<a name="4"></a></h2><p>To get an idea of the frequencies present in this signal, let's plot the frequency spectrum in blue, with an alias in red on both sides. To keep the plot clean, we'll only use one channel of the signal: Generate FFT plot for original signal with 1 alias on both sides for only the left channel. (NOTE: <tt>fftplot</tt> is not a built-in command in Matlab, but a custom one taking care of both calculating the fourier transform as well as plotting the frequency spectrum)</p><pre class="codeinput">fftplot(y(:,1),Fs,1);
+</pre><img vspace="5" hspace="5" src="nyquist_demo_01.png" alt=""> <p>For now, zoom in on the frequencies up to 5 kHz.</p><pre class="codeinput">xlim([0 5e3]);
+</pre><img vspace="5" hspace="5" src="nyquist_demo_02.png" alt=""> <h2>A small synthesizer<a name="6"></a></h2><p>The song clearly shows 740 Hz, 1480 Hz, 2220 Hz, etc. as dominant frequencies in the signal. To check what this is, let's create a signal of our own (lasting 3 seconds), containing only these frequencies:</p><pre class="codeinput">t = 0:1/44100:3;
+mysignal = zeros(size(t));
+Nharmonics = 6; <span class="comment">% Number of multiples</span>
+<span class="keyword">for</span> k = 1:Nharmonics
+    mysignal = mysignal + cos(2*pi*k*740*t);
+<span class="keyword">end</span>
+</pre><p>You can check what our signal sounds like by using the <tt>soundsc</tt> command:</p><pre class="codeinput">soundsc(mysignal,44100);
+</pre><p>You'll notice that our artificially created signal sounds just like the trumpet at the beginning of the song. Indeed, we have created a cheap synthesizer!</p><h2>Choosing a lower sampling frequency<a name="9"></a></h2><p>The Nyquist&#8211;Shannon sampling theorem states that we need to choose our sampling frequency at least twice as high as the highest frequency of interest in the signal, to prevent aliases from interfering with our actual signal. The following plots show how the red aliases shown in an earlier figure will overlap with our actual frequency spectrum (in blue) when we sample at 1/2, 1/4, 1/8 and 1/16 of the original sampling frequency. These plots are created by taking the original frequency spectrum calculated with a sampling frequency of 44.1 kHz and "manually" shifting the aliases to the new sampling frequency.</p><pre class="codeinput">range = [0 10e3];
+figure; fftplot(y(:,1),Fs,1,Fs/2); xlim(range);
+title([<span class="string">'Sampling frequency: '</span> num2str(Fs/2) <span class="string">' Hz'</span>]);
+figure; fftplot(y(:,1),Fs,1,Fs/4); xlim(range);
+title([<span class="string">'Sampling frequency: '</span> num2str(Fs/4) <span class="string">' Hz'</span>]);
+figure; fftplot(y(:,1),Fs,1,Fs/8); xlim(range);
+title([<span class="string">'Sampling frequency: '</span> num2str(Fs/8) <span class="string">' Hz'</span>]);
+figure; fftplot(y(:,1),Fs,1,Fs/16); xlim(range);
+title([<span class="string">'Sampling frequency: '</span> num2str(Fs/16) <span class="string">' Hz'</span>]);
+</pre><img vspace="5" hspace="5" src="nyquist_demo_03.png" alt=""> <img vspace="5" hspace="5" src="nyquist_demo_04.png" alt=""> <img vspace="5" hspace="5" src="nyquist_demo_05.png" alt=""> <img vspace="5" hspace="5" src="nyquist_demo_06.png" alt=""> <p>From these plots, you can expect that sampling at 22050 Hz (1/2 of the original sampling rate) will not have a big influence on the quality of the sound, whereas sampling at 2756.25 Hz (1/16 of the original sampling rate will most likely cause a mess. You can check this by downsampling the signal <i>y</i> and listening to the result:</p><pre class="codeinput"><span class="comment">% Downsample by factor 2 and listen</span>
+y2 = downsample(y,2);
+soundsc(y2,round(Fs/2));
+
+<span class="comment">% Downsample by factor 16 and listen</span>
+y16 = downsample(y,16);
+soundsc(y16,round(Fs/16));
+</pre><p>To verify our frequency spectrum for a sampling frequency of 2756.25 Hz, we can also do a new calculation of the frequency spectrum with <i>y16</i> as our starting point. This time, we will not add aliases to the spectrum manually, as these should pop up "automatically" because of the sampling frequency that was chosen way too low.</p><pre class="codeinput">fftplot(y16(:,1),Fs/16,0); xlim(range);
+title([<span class="string">'Sampling frequency: '</span> num2str(Fs/16) <span class="string">' Hz'</span>]);
+</pre><img vspace="5" hspace="5" src="nyquist_demo_07.png" alt=""> <p>As a result of the sampling frequency of 2756.25 Hz, the spectrum can obviously only be calculated up to half that frequency. When comparing this figure to the one we created manually, it is clear that the "red alias" peaks now show up in the original spectrum that we get from our low-sampled signal.</p><p>Take another look at the first plot showing the frequency spectrum for a sampling frequency of 2756.25 Hz.</p><pre class="codeinput">figure; fftplot(y(:,1),Fs,1,Fs/16); xlim(range);
+title([<span class="string">'Sampling frequency: '</span> num2str(Fs/16) <span class="string">' Hz'</span>]);
+</pre><img vspace="5" hspace="5" src="nyquist_demo_08.png" alt=""> <p>The frequencies below 500 Hz are pretty much safe from aliasing effects. If you listen to the <i>y16</i> clip again, you should be able to confirm this. How?</p><pre class="codeinput">soundsc(y16,round(Fs/16));
+</pre><p class="footer"><br><a href="http://www.mathworks.com/products/matlab/">Published with MATLAB&reg; R2016a</a><br></p></div><!--
+##### SOURCE BEGIN #####
+%% DEMO: Frequency domain / Effects of aliasing
+
+%% Read the audio file
+% For this *demo* , we'll use the first few seconds of the song "Short Skirt,
+% Long Jacket" by Cake. Let's start by opening up the audio file, to get a
+% sampled signal of it in Matlab.
+filename = 'shortskirt.m4a';
+[y,Fs] = audioread(filename);
+%%
+% The variable _y_ is a matrix of samples in which the two columns 
+% represent both stereo channels. The variable _Fs_ contains the sampling
+% frequency:
+Fs
+%% 
+% For demo purposes, we only need the first 10 seconds of this song, i.e.
+% the first 10*Fs samples
+y = y(1:10*Fs,:);
+%% Plot the frequency spectrum
+% To get an idea of the frequencies present in this signal, let's plot the 
+% frequency spectrum in blue, with an alias in red on both sides. To keep
+% the plot clean, we'll only use one channel of the signal:
+% Generate FFT plot for original signal with 1 alias on both sides for only
+% the left channel. (NOTE: |fftplot| is not a built-in command in Matlab,
+% but a custom one taking care of both calculating the fourier transform as
+% well as plotting the frequency spectrum)
+fftplot(y(:,1),Fs,1);
+%%
+% For now, zoom in on the frequencies up to 5 kHz.
+xlim([0 5e3]);
+
+%% A small synthesizer
+% The song clearly shows 740 Hz, 1480 Hz, 2220 Hz, etc. as dominant 
+% frequencies in the signal. To check what this is, let's create a signal
+% of our own (lasting 3 seconds), containing only these frequencies:
+t = 0:1/44100:3;
+mysignal = zeros(size(t));
+Nharmonics = 6; % Number of multiples
+for k = 1:Nharmonics
+    mysignal = mysignal + cos(2*pi*k*740*t);
+end
+%%
+% You can check what our signal sounds like by using the |soundsc| command:
+soundsc(mysignal,44100);
+%%
+% You'll notice that our artificially created signal sounds just like the
+% trumpet at the beginning of the song. Indeed, we have created a cheap
+% synthesizer!
+
+%% Choosing a lower sampling frequency
+% The Nyquist–Shannon sampling theorem states that we need to choose our
+% sampling frequency at least twice as high as the highest frequency of
+% interest in the signal, to prevent aliases from interfering with our 
+% actual signal. The following plots show how the red aliases shown in an
+% earlier figure will overlap with our actual frequency spectrum (in blue)
+% when we sample at 1/2, 1/4, 1/8 and 1/16 of the original sampling
+% frequency. These plots are created by taking the original frequency
+% spectrum calculated with a sampling frequency of 44.1 kHz and "manually" 
+% shifting the aliases to the new sampling frequency.
+range = [0 10e3];
+figure; fftplot(y(:,1),Fs,1,Fs/2); xlim(range);
+title(['Sampling frequency: ' num2str(Fs/2) ' Hz']);
+figure; fftplot(y(:,1),Fs,1,Fs/4); xlim(range);
+title(['Sampling frequency: ' num2str(Fs/4) ' Hz']);
+figure; fftplot(y(:,1),Fs,1,Fs/8); xlim(range);
+title(['Sampling frequency: ' num2str(Fs/8) ' Hz']);
+figure; fftplot(y(:,1),Fs,1,Fs/16); xlim(range);
+title(['Sampling frequency: ' num2str(Fs/16) ' Hz']);
+
+%%
+% From these plots, you can expect that sampling at 22050 Hz (1/2 of the 
+% original sampling rate) will not have a big influence on the quality of 
+% the sound, whereas sampling at 2756.25 Hz (1/16 of the original sampling
+% rate will most likely cause a mess. You can check this by downsampling
+% the signal _y_ and listening to the result:
+
+% Downsample by factor 2 and listen
+y2 = downsample(y,2);
+soundsc(y2,round(Fs/2));
+
+% Downsample by factor 16 and listen
+y16 = downsample(y,16);
+soundsc(y16,round(Fs/16));
+
+%%
+% To verify our frequency spectrum for a sampling frequency of 2756.25 Hz,
+% we can also do a new calculation of the frequency spectrum with _y16_ as 
+% our starting point. This time, we will not add aliases to the spectrum
+% manually, as these should pop up "automatically" because of the sampling
+% frequency that was chosen way too low.
+fftplot(y16(:,1),Fs/16,0); xlim(range); 
+title(['Sampling frequency: ' num2str(Fs/16) ' Hz']);
+
+%%
+% As a result of the sampling frequency of 2756.25 Hz, the spectrum can
+% obviously only be calculated up to half that frequency. When
+% comparing this figure to the one we created manually, it is clear that
+% the "red alias" peaks now show up in the original spectrum that we get
+% from our low-sampled signal.
+
+%%
+% Take another look at the first plot showing the frequency spectrum for a
+% sampling frequency of 2756.25 Hz. 
+figure; fftplot(y(:,1),Fs,1,Fs/16); xlim(range);
+title(['Sampling frequency: ' num2str(Fs/16) ' Hz']);
+%%
+% The frequencies below 500 Hz are pretty much safe from aliasing effects.
+% If you listen to the _y16_ clip again, you should be able to confirm
+% this. How?
+soundsc(y16,round(Fs/16));
+
+##### SOURCE END #####
+--></body></html>
