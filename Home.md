@@ -4,6 +4,7 @@ Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotec
 
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/dis10/issues) aan.
 
+[Testje](Presentaties/aliasing_demo/nyquist_demo.html)
 ## Cursushandleiding
 
 - [Cursushandleiding\_DIS10.pdf](Cursushandleiding/Cursushandleiding_DIS10.pdf) om dubbelzijdig af te drukken.
