@@ -15,7 +15,7 @@ De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
 
 |Powerpoint|PDF|Opmerking|
 |---|---|---|
-|[DIS10\_WK1.pptx](Presentaties/DIS10\_WK1.pptx) | [DIS10\_WK1.pdf](Presentaties/DIS10\_WK1.pdf) |           |
+|[DIS10\_WK1.pptx](Presentaties/DIS10_WK1.pptx) | [DIS10\_WK1.pdf](Presentaties/DIS10_WK1.pdf) |           |
 | DIS10\_week2.pptx | DIS10\_week2.pdf |           |
 | DIS10\_week3.pptx | DIS10\_week3.pdf |           |
 | DIS10\_week5.pptx | DIS10\_week5.pdf |           |
