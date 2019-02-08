@@ -32,4 +32,4 @@ In kwartaal 3 zijn er twee practicumopdrachten:
 ## Extra studiemateriaal
 - [Presentatie\_Uitwerkingen\_WK1.pdf](Presentaties/Presentatie_Uitwerkingen_WK1.pdf)
 - [Uitleg over aliasing](https://htmlpreview.github.io/?https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Presentaties/aliasing_demo/nyquist_demo.html).
-- [Oefenopgaven week 1] (Opdrachten/Extra_opgaven_WK1.pdf)
+- [Oefenopgaven\_week\_1.pdf] (Opdrachten/Extra_opgaven_WK1.pdf)
