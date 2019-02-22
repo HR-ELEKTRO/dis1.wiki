@@ -22,6 +22,9 @@ De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
 | DIS10\_week6.pptx | DIS10\_week6.pdf |           |
 | DIS10\_week8.pptx | DIS10\_week8.pdf |           |
 
+## Formuleblad
+- [DIS10\_Formuleblad.pdf](DIS10_Formuleblad.pdf)
+
 ## Practicumopdrachten
 
 In kwartaal 3 zijn er twee practicumopdrachten:
@@ -29,8 +32,9 @@ In kwartaal 3 zijn er twee practicumopdrachten:
 - DIS10_opdracht_week4.pdf
 - DIS10_opdracht_week7.pdf
 
-## Formuleblad
-- [DIS10\_Formuleblad.pdf](DIS10_Formuleblad.pdf)
+## Verslag eisen
+- [DIS10\_Verslag\_Eisen.pdf](Verslag/DIS10_Verslag_Eisen.pdf) om dubbelzijdig af te drukken.
+- [DIS10\_Verslag\_Eisen\_ebook.pdf](Verslag/DIS10_Verslag_Eisen_ebook.pdf) om online te bekijken.
 
 ## Extra studiemateriaal
 - [Presentatie\_Uitwerkingen\_WK1.pdf](Presentaties/Presentatie_Uitwerkingen_WK1.pdf)
