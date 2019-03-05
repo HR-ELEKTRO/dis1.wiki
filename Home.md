@@ -29,7 +29,7 @@ De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
 
 In kwartaal 3 zijn er twee practicumopdrachten:
 
-- [DIS10_opdracht_week4.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1.pdf) met audiobestand : [wannabe_in_la](Opdrachten/Matlab_Opdrachten/wannabe_in_la.wav)
+- [DIS10_opdracht_week4.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1.pdf) of [DIS10_opdracht_week4\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1_ebook.pdf) met audiobestand : [wannabe_in_la](Opdrachten/Matlab_Opdrachten/wannabe_in_la.wav)
 - DIS10_opdracht_week7.pdf
 
 ## Verslag eisen
