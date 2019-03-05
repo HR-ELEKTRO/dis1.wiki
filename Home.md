@@ -29,7 +29,7 @@ De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
 
 In kwartaal 3 zijn er twee practicumopdrachten:
 
-- DIS10_opdracht_week4.pdf
+- [DIS10_opdracht_week4.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1.pdf)
 - DIS10_opdracht_week7.pdf
 
 ## Verslag eisen
