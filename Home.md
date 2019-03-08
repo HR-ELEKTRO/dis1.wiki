@@ -13,12 +13,12 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
 
-|Powerpoint|PDF|Oefenopgaven|Overig
-|---|---|---|---|
-|[DIS10\_WK1.pptx](Presentaties/DIS10_WK1.pptx) | [DIS10\_WK1.pdf](Presentaties/DIS10_WK1.pdf) | [Oefenopgaven\_week\_1.pdf](Opdrachten/Extra_opgaven_WK1.pdf)           |[Presentatie\_Uitwerkingen\_WK1.pdf](Presentaties/Presentatie_Uitwerkingen_WK1.pdf),<br>[Uitleg over aliasing](https://htmlpreview.github.io/?https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Presentaties/aliasing_demo/nyquist_demo.html)|
+|Powerpoint|PDF|Overig|
+|---|---|---|
+|[DIS10\_WK1.pptx](Presentaties/DIS10_WK1.pptx) | [DIS10\_WK1.pdf](Presentaties/DIS10_WK1.pdf) | [Oefenopgaven\_week\_1.pdf](Opdrachten/Extra_opgaven_WK1.pdf), [Presentatie\_Uitwerkingen\_WK1.pdf](Presentaties/Presentatie_Uitwerkingen_WK1.pdf), [Uitleg over aliasing](https://htmlpreview.github.io/?https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Presentaties/aliasing_demo/nyquist_demo.html)|
 |[DIS10\_WK2.pptx](Presentaties/DIS10_WK2.pptx) | [DIS10\_WK2.pdf](Presentaties/DIS10_WK2.pdf) |           |
-|[DIS10\_WK3.pptx](Presentaties/DIS10_WK3.pptx) | [DIS10\_WK3.pdf](Presentaties/DIS10_WK3.pdf) | |[Uitwerking\_Opg\_3.9.pdf](Presentaties/Uitwerking_Opg_3.9.pdf)|
-| DIS10\_week5.pptx | DIS10\_week5.pdf | [Oefenopgaven\_week\_5.pdf](Opdrachten/Extra_opgaven_WK5.pdf)          |
+|[DIS10\_WK3.pptx](Presentaties/DIS10_WK3.pptx) | [DIS10\_WK3.pdf](Presentaties/DIS10_WK3.pdf) | [Uitwerking\_Opg\_3.9.pdf](Presentaties/Uitwerking_Opg_3.9.pdf)|
+| DIS10\_week5.pptx | DIS10\_week5.pdf | [Oefenopgaven\_week\_5.pdf](Opdrachten/Extra_opgaven_WK5.pdf) |
 | DIS10\_week6.pptx | DIS10\_week6.pdf |           |
 | DIS10\_week8.pptx | DIS10\_week8.pdf |           |
 
@@ -29,7 +29,9 @@ De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
 
 In kwartaal 3 zijn er twee practicumopdrachten:
 
-- [DIS10_opdracht_week4.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1.pdf) of [DIS10_opdracht_week4\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1_ebook.pdf) met audiobestand : [wannabe_in_la](Opdrachten/Matlab_Opdrachten/wannabe_in_la.wav)
+- [DIS10_opdracht_week4.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1.pdf)
+- [DIS10_opdracht_week4\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1_ebook.pdf)
+- Audiobestand: [wannabe_in_la](Opdrachten/Matlab_Opdrachten/wannabe_in_la.wav)
 - DIS10_opdracht_week7.pdf
 
 ## Verslag eisen
