@@ -31,7 +31,7 @@ Systeemresponsies en signaaltransformaties
 
 - [DIS10\_Matlab\_opdracht\_1.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1.pdf)
 - [DIS10\_Matlab\_opdracht\_1\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1_ebook.pdf)
-- Audiobestand:
+- Audiobestand: [wannabe\_in\_la.wav](Opdrachten/Matlab_Opdrachten/wannabe_in_la.wav)
 
 ## Matlab opdracht 2
 
