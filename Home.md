@@ -30,7 +30,7 @@ De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
 Systeemresponsies en signaaltransformaties
 
 - [DIS10\_Matlab\_opdracht\_1.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1.pdf)
-- [DIS10\_opdracht_week4\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1_ebook.pdf)
+- [DIS10\_Matlab\_opdracht\_1\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1_ebook.pdf)
 - Audiobestand:
 
 ## Matlab opdracht 2
@@ -40,7 +40,7 @@ Notch filter ontwerp en realisatie
 - [DIS10\_Matlab\_opdracht\_2.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2.pdf)
 - [DIS10\_Matlab\_opdracht\_2\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1_ebook.pdf)
 - .mat file:  [inputsound.mat](Opdrachten/Matlab_Opdrachten/inputsound.mat)
-- [dspassign.p](Opdrachten/dspassign.p)
+- [dsp_assign.p](Opdrachten/dsp_assign.p)
 - [calcparam.p](Opdrachten/calcparam.p)
 - [addfade.p](Opdrachten/addfade.p)
 
