@@ -15,7 +15,7 @@ De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
 
 |Powerpoint|PDF|Overig|
 |---|---|---|
-|[DIS10\_WK1.pptx](Presentaties/DIS10_WK1.pptx) | [DIS10\_WK1.pdf](Presentaties/DIS10_WK1.pdf) | [Oefenopgaven\_week\_1.pdf](Opdrachten/Extra_opgaven_WK1.pdf), [Presentatie\_Uitwerkingen\_WK1.pdf](Presentaties/Presentatie_Uitwerkingen_WK1.pdf), [Uitleg over aliasing](https://htmlpreview.github.io/?https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Presentaties/aliasing_demo/nyquist_demo.html)|
+|[DIS10\_WK1.pptx](Presentaties/DIS10_WK1.pptx) | [DIS10\_WK1.pdf](Presentaties/DIS10_WK1.pdf) | [Oefenopgaven\_week\_1.pdf](Opdrachten/Extra_opgaven_WK1.pdf), [Presentatie\_Uitwerkingen\_WK1.pdf](Presentaties/Presentatie_Uitwerkingen_WK1.pdf), [Uitleg over aliasing](https://htmlpreview.github.io/?https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Presentaties/aliasing_demo/nyquist_demo.html), [fftplot.m](Presentaties/aliasing_demo/fftplot.m), |
 |[DIS10\_WK2.pptx](Presentaties/DIS10_WK2.pptx) | [DIS10\_WK2.pdf](Presentaties/DIS10_WK2.pdf) |           |
 |[DIS10\_WK3.pptx](Presentaties/DIS10_WK3.pptx) | [DIS10\_WK3.pdf](Presentaties/DIS10_WK3.pdf) | [Uitwerking\_Opg\_3.9.pdf](Presentaties/Uitwerking_Opg_3.9.pdf)|
 |[DIS10\_WK5.pptx](Presentaties/DIS10_WK5.pptx) | [DIS10\_WK5.pdf](Presentaties/DIS10_WK5.pdf) |[Oefenopgaven\_week\_5.pdf](Opdrachten/Extra_opgaven_WK5.pdf),  [Uitwerkingen_Oefenopgaven\_week\_5.pdf](Opdrachten/Extra_opgaven_WK5_uitwerkingen.pdf) |
@@ -25,14 +25,24 @@ De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
 ## Formuleblad
 - [DIS10\_Formuleblad.pdf](DIS10_Formuleblad.pdf)
 
-## Practicumopdrachten
+## Matlab opdracht 1
 
-In kwartaal 3 zijn er twee practicumopdrachten:
+Systeemresponsies en signaaltransformaties
 
-- [DIS10_opdracht_week4.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1.pdf)
-- [DIS10_opdracht_week4\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1_ebook.pdf)
-- Audiobestand: [wannabe_in_la](Opdrachten/Matlab_Opdrachten/wannabe_in_la.wav)
-- DIS10_opdracht_week7.pdf
+- [DIS10\_Matlab\_opdracht\_1.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1.pdf)
+- [DIS10\_opdracht_week4\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1_ebook.pdf)
+- Audiobestand:
+
+## Matlab opdracht 2
+
+Notch filter ontwerp en realisatie
+
+- [DIS10\_Matlab\_opdracht\_2.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2.pdf)
+- [DIS10\_Matlab\_opdracht\_2\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1_ebook.pdf)
+- .mat file:  [inputsound.mat](Opdrachten/Matlab_Opdrachten/inputsound.mat)
+- [dspassign.p](Opdrachten/dspassign.p)
+- [calcparam.p](Opdrachten/calcparam.p)
+- [addfade.p](Opdrachten/addfade.p)
 
 ## Verslag eisen
 - [DIS10\_Verslag\_Eisen.pdf](Verslag/DIS10_Verslag_Eisen.pdf) om dubbelzijdig af te drukken.
