@@ -40,9 +40,9 @@ Notch filter ontwerp en realisatie
 - [DIS10\_Matlab\_opdracht\_2.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2.pdf)
 - [DIS10\_Matlab\_opdracht\_2\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2_ebook.pdf)
 - .mat file:  [inputsound.mat](Opdrachten/Matlab_Opdrachten/inputsound.mat)
-- [dsp_assign.p](Opdrachten/dsp_assign.p)
-- [calcparam.p](Opdrachten/calcparam.p)
-- [addfade.p](Opdrachten/addfade.p)
+- [dsp_assign.p](Opdrachten/Matlab_Opdrachten/dsp_assign.p)
+- [calcparam.p](Opdrachten/Matlab_Opdrachten/calcparam.p)
+- [addfade.p](Opdrachten/Matlab_Opdrachten/addfade.p)
 
 ## Verslag eisen
 - [DIS10\_Verslag\_Eisen.pdf](Verslag/DIS10_Verslag_Eisen.pdf) om dubbelzijdig af te drukken.
