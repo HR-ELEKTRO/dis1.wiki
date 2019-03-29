@@ -25,6 +25,11 @@ De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
 ## Formuleblad
 - [DIS10\_Formuleblad.pdf](DIS10_Formuleblad.pdf)
 
+## Oefentoets
+
+- [DIS10\_Oefentoets.pdf](Opdrachten/DIS10_Oefentoets.pdf)
+- [DIS10\_Oefentoets\_uitwerkingen.pdf](Opdrachten/DIS10_Oefentoets_uitwerkingen.pdf)
+
 ## Matlab opdracht 1
 
 Systeemresponsies en signaaltransformaties
