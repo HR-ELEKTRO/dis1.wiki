@@ -20,7 +20,7 @@ De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
 |[DIS10\_WK3.pptx](Presentaties/DIS10_WK3.pptx) | [DIS10\_WK3.pdf](Presentaties/DIS10_WK3.pdf) | [Uitwerking\_Opg\_3.9.pdf](Presentaties/Uitwerking_Opg_3.9.pdf)|
 |[DIS10\_WK5.pptx](Presentaties/DIS10_WK5.pptx) | [DIS10\_WK5.pdf](Presentaties/DIS10_WK5.pdf) |[Oefenopgaven\_week\_5.pdf](Opdrachten/Extra_opgaven_WK5.pdf),  [Uitwerkingen_Oefenopgaven\_week\_5.pdf](Opdrachten/Extra_opgaven_WK5_uitwerkingen.pdf) |
 | [DIS10\_WK6.pptx](Presentaties/DIS10_WK6.pptx) | [DIS10\_WK6.pdf](Presentaties/DIS10_WK6.pdf) |[Oefenopgaven\_week\_6.pdf](Opdrachten/Extra_opgaven_WK6.pdf), [Oefenopgaven\_week\_6\_uitwerkingen.pdf](Opdrachten/Extra_opgaven_WK6_uitwerkingen.pdf), [Filter\_types\_WK6.pptx](Presentaties/Filter_types_WK6.pptx)|
-| DIS10\_week8.pptx | DIS10\_week8.pdf |           |
+| [DIS10\_Poster\_WK8\_ER4A.drawio](Presentaties/DIS10_WK8_ER4A.drawio) |  | www.draw.io <br />Vul deze poster zelf aan met eventueel ontbrekende onderdelen of verdere detaillering. |
 
 ## Formuleblad
 - [DIS10\_Formuleblad.pdf](DIS10_Formuleblad.pdf)
