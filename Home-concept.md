@@ -53,5 +53,5 @@ De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
 
 ## Extra studiemateriaal
 
-- [Vaste-kommaberekeningen.pdf](Opdrachten/Hardware_Opdrachten/Vaste-kommaberekeningen.pdf) om dubbelzijdig af te drukken.
-- [Vaste-kommaberekeningen\_ebook.pdf](Opdrachten/Hardware_Opdrachten/Vaste-kommaberekeningen_ebook.pdf) om online te bekijken.
+- [Fixed-point_berekeningen.pdf](Opdrachten/Hardware_Opdrachten/Fixed-point_berekeningen.pdf) om dubbelzijdig af te drukken.
+- [Fixed-point_berekeningen\_ebook.pdf](Opdrachten/Hardware_Opdrachten/Fixed-point_berekeningen_ebook.pdf) om online te bekijken.
