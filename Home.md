@@ -30,28 +30,29 @@ De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
 - [DIS10\_Oefentoets.pdf](Opdrachten/DIS10_Oefentoets.pdf)
 - [DIS10\_Oefentoets\_uitwerkingen.pdf](Opdrachten/DIS10_Oefentoets_uitwerkingen.pdf)
 
-## Matlab opdracht 1
+## Matlab opdrachten
 
-Systeemresponsies en signaaltransformaties
+| # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
+|---|-------|------------------|--------------------|--------------------|
+| 1 | Systeemresponsies en signaaltransformaties |[DIS10\_Matlab\_opdracht\_1.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1.pdf)|[DIS10\_Matlab\_opdracht\_1\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1_ebook.pdf)|[wannabe\_in\_la.wav](Opdrachten/Matlab_Opdrachten/wannabe_in_la.wav)|
+| 2 | Notch filter ontwerp en realisatie | [DIS10\_Matlab\_opdracht\_2.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2.pdf)|[DIS10\_Matlab\_opdracht\_2\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2_ebook.pdf)|[inputsound.mat](Opdrachten/Matlab_Opdrachten/inputsound.mat),  [dsp_assign.p](Opdrachten/Matlab_Opdrachten/dsp_assign.p), [calcparam.p](Opdrachten/Matlab_Opdrachten/calcparam.p), [addfade.p](Opdrachten/Matlab_Opdrachten/addfade.p)|
 
-- [DIS10\_Matlab\_opdracht\_1.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1.pdf)
-- [DIS10\_Matlab\_opdracht\_1\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1_ebook.pdf)
-- Audiobestand: [wannabe\_in\_la.wav](Opdrachten/Matlab_Opdrachten/wannabe_in_la.wav)
-
-## Matlab opdracht 2
-
-Notch filter ontwerp en realisatie
-
-- [DIS10\_Matlab\_opdracht\_2.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2.pdf)
-- [DIS10\_Matlab\_opdracht\_2\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2_ebook.pdf)
-- .mat file:  [inputsound.mat](Opdrachten/Matlab_Opdrachten/inputsound.mat)
-- [dsp_assign.p](Opdrachten/Matlab_Opdrachten/dsp_assign.p)
-- [calcparam.p](Opdrachten/Matlab_Opdrachten/calcparam.p)
-- [addfade.p](Opdrachten/Matlab_Opdrachten/addfade.p)
+## Hardware opdrachten
+| # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
+|---|-------|------------------|--------------------|--------------------|
+| 0 | Introductie |[DIS10\_Hardware\_opdracht\_0.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_0.pdf)|[DIS10\_Hardware\_opdracht\_0\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_0_ebook.pdf)||
+| 1 | Demoprogramma |[DIS10\_Hardware\_opdracht\_1.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1.pdf)|[DIS10\_Hardware\_opdracht\_1\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1_ebook.pdf)|[line_in_2_line_out.zip](Opdrachten/Hardware_Opdrachten/line_in_2_line_out.zip)|
+| 2 | Output en interrupts |[DIS10\_Hardware\_opdracht\_2.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2.pdf)|[DIS10\_Hardware\_opdracht\_2\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_ebook.pdf)|[audioSine1kHz/main_nortos.c](https://bitbucket.org/HR_ELEKTRO/dis10/raw/master/Hardware_Opdrachten/progs/audioSine1kHz/main_nortos.c) [audioInterrupt/main_nortos.c](https://bitbucket.org/HR_ELEKTRO/dis10/raw/master/Hardware_Opdrachten/progs/audioInterrupt/main_nortos.c)|
+| 3 | Input en interrupts |[DIS10\_Hardware\_opdracht\_3.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3.pdf)|[DIS10\_Hardware\_opdracht\_3\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_ebook.pdf)||
+| 4 | Echo |[DIS10\_Hardware\_opdracht\_4.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4.pdf)|[DIS10\_Hardware\_opdracht\_4\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_ebook.pdf)||
+| 5 | FIR-filters |[DIS10\_Hardware\_opdracht\_5.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5.pdf)|[DIS10\_Hardware\_opdracht\_5\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_ebook.pdf)||
 
 ## Verslag eisen
 - [DIS10\_Verslag\_Eisen.pdf](Verslag/DIS10_Verslag_Eisen.pdf) om dubbelzijdig af te drukken.
 - [DIS10\_Verslag\_Eisen\_ebook.pdf](Verslag/DIS10_Verslag_Eisen_ebook.pdf) om online te bekijken.
 
 ## Extra studiemateriaal
+
+- [Fixed-point_berekeningen.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Fixed-point_berekeningen.pdf) om dubbelzijdig af te drukken.
+- [Fixed-point_berekeningen\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Fixed-point_berekeningen_ebook.pdf) om online te bekijken.
 
