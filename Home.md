@@ -25,10 +25,12 @@ De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
 ## Formuleblad
 - [DIS10\_Formuleblad.pdf](DIS10_Formuleblad.pdf)
 
-## Oefentoets
+## Oefentoetsen
 
 - [DIS10\_Oefentoets.pdf](Opdrachten/DIS10_Oefentoets.pdf)
 - [DIS10\_Oefentoets\_uitwerkingen.pdf](Opdrachten/DIS10_Oefentoets_uitwerkingen.pdf)
+- [DIS10\_toets\_T3\_2018-2019.pdf](Opdrachten/DIS10_toets_T3_2018-2019.pdf)
+- [DIS10\_toets\_T3\_2018-2019\_uitwerkingen.pdf](Opdrachten/DIS10_toets_T3_2018-2019_uitwerkingen.pdf)
 
 ## Matlab opdrachten
 
