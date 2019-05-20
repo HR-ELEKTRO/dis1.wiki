@@ -9,6 +9,11 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 - [Cursushandleiding\_DIS10.pdf](Cursushandleiding/Cursushandleiding_DIS10.pdf) om dubbelzijdig af te drukken.
 - [Cursushandleiding\_DIS10\_ebook.pdf](Cursushandleiding/Cursushandleiding_DIS10_ebook.pdf) om online te bekijken.
 
+## Dictaat Digitale Regelsystemen
+
+- [Dictaat\_DIS10.pdf](Dictaat/Dictaat_DIS10.pdf) om dubbelzijdig af te drukken.
+- [Dictaat\_DIS10\_ebook.pdf](Dictaat/Dictaat_DIS10_ebook.pdf) om online te bekijken.
+
 ## Presentaties en oefenmateriaal
 
 De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
