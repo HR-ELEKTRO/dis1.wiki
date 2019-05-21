@@ -16,7 +16,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Presentaties en oefenmateriaal
 
-De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
+De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinden:
 
 |Powerpoint|PDF|Overig|
 |---|---|---|
@@ -26,6 +26,8 @@ De in kwartaal 3 in de theorielessen gegeven presentaties kun je hier vinden:
 |[DIS10\_WK5.pptx](Presentaties/DIS10_WK5.pptx) | [DIS10\_WK5.pdf](Presentaties/DIS10_WK5.pdf) |[Oefenopgaven\_week\_5.pdf](Opdrachten/Extra_opgaven_WK5.pdf),  [Uitwerkingen_Oefenopgaven\_week\_5.pdf](Opdrachten/Extra_opgaven_WK5_uitwerkingen.pdf) |
 | [DIS10\_WK6.pptx](Presentaties/DIS10_WK6.pptx) | [DIS10\_WK6.pdf](Presentaties/DIS10_WK6.pdf) |[Oefenopgaven\_week\_6.pdf](Opdrachten/Extra_opgaven_WK6.pdf), [Oefenopgaven\_week\_6\_uitwerkingen.pdf](Opdrachten/Extra_opgaven_WK6_uitwerkingen.pdf), [Filter\_types\_WK6.pptx](Presentaties/Filter_types_WK6.pptx)|
 | [DIS10\_Poster\_WK8\_ER4A.drawio](Presentaties/DIS10_WK8_ER4A.zip) |  | www.draw.io. Vul deze poster zelf aan met eventueel ontbrekende onderdelen of verdere detaillering. |
+| [DIS10\_WK4\_3.pptx](Presentaties/DIS10_WK4_3.pptx) | [DIS10\_WK4\_3.pdf](Presentaties/DIS10_WK4_3.pdf) |  |
+|  | [DIS10\_WK4\_4.pdf](Presentaties/DIS10_WK4_4.pdf) |  |
 
 ## Formuleblad
 - [DIS10\_Formuleblad.pdf](DIS10_Formuleblad.pdf)
