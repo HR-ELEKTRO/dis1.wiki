@@ -28,6 +28,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 | [DIS10\_Poster\_WK8\_ER4A.drawio](Presentaties/DIS10_WK8_ER4A.zip) |  | www.draw.io. Vul deze poster zelf aan met eventueel ontbrekende onderdelen of verdere detaillering. |
 | [DIS10\_WK4\_3.pptx](Presentaties/DIS10_WK4_3.pptx) | [DIS10\_WK4\_3.pdf](Presentaties/DIS10_WK4_3.pdf) |  |
 |  | [DIS10\_WK4\_4.pdf](Presentaties/DIS10_WK4_4.pdf) |  |
+| | [DIS10\_WK4\_5.pdf](Presentaties/DIS10_WK4_5.pdf) | |
 
 ## Formuleblad
 - [DIS10\_Formuleblad.pdf](DIS10_Formuleblad.pdf)
