@@ -55,6 +55,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 | 3 | Input en interrupts |[DIS10\_Hardware\_opdracht\_3.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3.pdf)|[DIS10\_Hardware\_opdracht\_3\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_ebook.pdf)||
 | 4 | Echo |[DIS10\_Hardware\_opdracht\_4.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4.pdf)|[DIS10\_Hardware\_opdracht\_4\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_ebook.pdf)||
 | 5 | FIR-filters |[DIS10\_Hardware\_opdracht\_5.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5.pdf)|[DIS10\_Hardware\_opdracht\_5\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_ebook.pdf)|[DIS10_Klas_A_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_Filterspecs.pdf), [DIS10_Klas_B_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_Filterspecs.pdf)|
+| 6 | Temperatuur-Regelaar |[DIS10\_Hardware\_opdracht\_6.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_6.pdf)|[DIS10\_Hardware\_opdracht\_6\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_6_ebook.pdf)|[temperatuurregelaar.zip](Opdrachten/Hardware_Opdrachten/temperatuurregelaar.zip)|
 
 ## Verslag eisen
 - [DIS10\_Verslag\_Eisen.pdf](Verslag/DIS10_Verslag_Eisen.pdf) om dubbelzijdig af te drukken.
