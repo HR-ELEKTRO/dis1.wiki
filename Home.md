@@ -80,3 +80,8 @@ Het theoretische deel kan herkanst worden door deel te nemen aan het herkansings
 | 2 | IIR-filters |[DIS10\_Hardware\_Opdracht\_H2.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_H2.pdf)|[DIS10\_Hardware\_Opdracht\_H2\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_H2_ebook.pdf)||
 | 3 | Temperatuurregelaar 2 |[DIS10\_Hardware\_Opdracht\_H3.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_H3.pdf)|[DIS10\_Hardware\_Opdracht\_H3\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_H3_ebook.pdf)|[temperatuurregelaarHerk.zip](Opdrachten/Hardware_Opdrachten/temperatuurregelaarHerk.zip)|
 
+## Verslag herkansing eisen
+
+- [DIS10\_Verslag\_Herk\_Eisen.pdf](Verslag/DIS10_Verslag_Herk_Eisen.pdf) om dubbelzijdig af te drukken.
+- [DIS10\_Verslag\_Herk\_Eisen\_ebook.pdf](Verslag/DIS10_Verslag_Herk_Eisen_ebook.pdf) om online te bekijken.
+
