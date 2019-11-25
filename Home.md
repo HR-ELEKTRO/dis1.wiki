@@ -2,7 +2,7 @@
 
 Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om studiemateriaal voor de cursus "DIS10 - Digitale Systemen 1" te verspreiden.
 
-Let op! Deze wiki is nog niet (geheel) bijgewerkt voor studiejaar 2019-2020.
+**Let op! Deze wiki is nog niet (geheel) bijgewerkt voor studiejaar 2019-2020.**
 
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/dis10/issues) aan.
 
