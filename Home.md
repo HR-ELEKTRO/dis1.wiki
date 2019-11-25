@@ -29,7 +29,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 | [DIS10\_WK6.pptx](Presentaties/DIS10_WK6.pptx) | [DIS10\_WK6.pdf](Presentaties/DIS10_WK6.pdf) |[Oefenopgaven\_week\_6.pdf](Opdrachten/Extra_opgaven_WK6.pdf), [Oefenopgaven\_week\_6\_uitwerkingen.pdf](Opdrachten/Extra_opgaven_WK6_uitwerkingen.pdf), [Filter\_types\_WK6.pptx](Presentaties/Filter_types_WK6.pptx)|
 | [DIS10\_Poster\_WK8\_ER4A.drawio](Presentaties/DIS10_WK8_ER4A.zip) |  | www.draw.io. Vul deze poster zelf aan met eventueel ontbrekende onderdelen of verdere detaillering. |
 | [DIS10\_WK4\_3.pptx](Presentaties/DIS10_WK4_3.pptx) | [DIS10\_WK4\_3.pdf](Presentaties/DIS10_WK4_3.pdf) |  |
-|  | [DIS10\_WK4\_4.pdf](Presentaties/DIS10_WK4_4.pdf) |  |
+| | [DIS10\_WK4\_4.pdf](Presentaties/DIS10_WK4_4.pdf) |  |
 | | [DIS10\_WK4\_5.pdf](Presentaties/DIS10_WK4_5.pdf) | |
 
 ## Formuleblad
@@ -57,7 +57,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 | 2 | FIR-filters |[DIS10\_Hardware\_opdracht\_2.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2.pdf)|[DIS10\_Hardware\_opdracht\_2\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_ebook.pdf)|[DIS10_Klas_A_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_Filterspecs.pdf), [DIS10_Klas_B_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_Filterspecs.pdf)|
 | 3 | IIR-filters |[DIS10\_Hardware\_opdracht\_3.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3.pdf)|[DIS10\_Hardware\_opdracht\_3\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_ebook.pdf)|[DIS10_Klas_A_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_Filterspecs.pdf), [DIS10_Klas_B_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_Filterspecs.pdf)|
 | 4 | Temperatuur-Regelaar |[DIS10\_Hardware\_opdracht\_4.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4.pdf)|[DIS10\_Hardware\_opdracht\_4\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_ebook.pdf)|[temperatuurregelaar.zip](Opdrachten/Hardware_Opdrachten/temperatuurregelaar.zip)|
-| 5 | Pingpong-Regelaar |[DIS10\_Hardware\_opdracht\_7.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_7.pdf)|[DIS10\_Hardware\_opdracht\_7\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_7_ebook.pdf)|[pingpong.zip](Opdrachten/Hardware_Opdrachten/pingpong.zip), [DIS10_Klas_A_PIDspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_PIDspecs.pdf), [DIS10_Klas_B_PIDspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_PIDspecs.pdf)|
+| 5 | Pingpong-Regelaar |[DIS10\_Hardware\_opdracht\_5.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5.pdf)|[DIS10\_Hardware\_opdracht\_5\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_ebook.pdf)|[pingpong.zip](Opdrachten/Hardware_Opdrachten/pingpong.zip), [DIS10_Klas_A_PIDspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_PIDspecs.pdf), [DIS10_Klas_B_PIDspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_PIDspecs.pdf)|
 
 ## Verslag eisen
 
