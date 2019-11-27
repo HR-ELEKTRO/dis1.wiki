@@ -47,7 +47,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 | # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
 |---|-------|------------------|--------------------|--------------------|
 | 1 | Systeemresponsies en signaaltransformaties |[DIS10\_Matlab\_opdracht\_1.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1.pdf)|[DIS10\_Matlab\_opdracht\_1\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1_ebook.pdf)|[wannabe\_in\_la.wav](Opdrachten/Matlab_Opdrachten/wannabe_in_la.wav)|
-| 2 | Notch filter ontwerp en realisatie | [DIS10\_Matlab\_opdracht\_2.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2.pdf)|[DIS10\_Matlab\_opdracht\_2\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2_ebook.pdf)|[inputsound.mat](Opdrachten/Matlab_Opdrachten/inputsound.mat),  [dsp_assign.p](Opdrachten/Matlab_Opdrachten/dsp_assign.p), [calcparam.p](Opdrachten/Matlab_Opdrachten/calcparam.p), [addfade.p](Opdrachten/Matlab_Opdrachten/addfade.p)|
+| 2 | Notch-filterontwerp en realisatie | [DIS10\_Matlab\_opdracht\_2.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2.pdf)|[DIS10\_Matlab\_opdracht\_2\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2_ebook.pdf)|[inputsound.mat](Opdrachten/Matlab_Opdrachten/inputsound.mat),  [dsp_assign.p](Opdrachten/Matlab_Opdrachten/dsp_assign.p), [calcparam.p](Opdrachten/Matlab_Opdrachten/calcparam.p), [addfade.p](Opdrachten/Matlab_Opdrachten/addfade.p)|
 
 ## Hardware opdrachten
 | # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
