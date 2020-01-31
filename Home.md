@@ -22,11 +22,11 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 
 |Powerpoint|PDF|Overig|
 |---|---|---|
-|[DIS10\_WK1.pptx](Presentaties/DIS10_WK1.pptx) | [DIS10\_WK1.pdf](Presentaties/DIS10_WK1.pdf) | [Oefenopgaven\_week\_1.pdf](Opdrachten/Extra_opgaven_WK1.pdf), [Presentatie\_Uitwerkingen\_WK1.pdf](Presentaties/Presentatie_Uitwerkingen_WK1.pdf), [Uitleg over aliasing](https://htmlpreview.github.io/?https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Presentaties/aliasing_demo/nyquist_demo.html), [fftplot.m](Presentaties/aliasing_demo/fftplot.m), |
+|[DIS10\_WK1.pptx](Presentaties/DIS10_WK1.pptx) | [DIS10\_WK1.pdf](Presentaties/DIS10_WK1.pdf) | [Oefenopgaven\_week\_1.pdf](Opdrachten/Extra_opgaven_WK1.pdf), [Uitleg over aliasing](https://htmlpreview.github.io/?https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Presentaties/aliasing_demo/nyquist_demo.html), [fftplot.m](Presentaties/aliasing_demo/fftplot.m), |
 |[DIS10\_WK2.pptx](Presentaties/DIS10_WK2.pptx) | [DIS10\_WK2.pdf](Presentaties/DIS10_WK2.pdf) |           |
-|[DIS10\_WK3.pptx](Presentaties/DIS10_WK3.pptx) | [DIS10\_WK3.pdf](Presentaties/DIS10_WK3.pdf) | [Uitwerking\_Opg\_3.9.pdf](Presentaties/Uitwerking_Opg_3.9.pdf)|
-|[DIS10\_WK5.pptx](Presentaties/DIS10_WK5.pptx) | [DIS10\_WK5.pdf](Presentaties/DIS10_WK5.pdf) |[Oefenopgaven\_week\_5.pdf](Opdrachten/Extra_opgaven_WK5.pdf),  [Uitwerkingen_Oefenopgaven\_week\_5.pdf](Opdrachten/Extra_opgaven_WK5_uitwerkingen.pdf) |
-| [DIS10\_WK6.pptx](Presentaties/DIS10_WK6.pptx) | [DIS10\_WK6.pdf](Presentaties/DIS10_WK6.pdf) |[Oefenopgaven\_week\_6.pdf](Opdrachten/Extra_opgaven_WK6.pdf), [Oefenopgaven\_week\_6\_uitwerkingen.pdf](Opdrachten/Extra_opgaven_WK6_uitwerkingen.pdf), [Filter\_types\_WK6.pptx](Presentaties/Filter_types_WK6.pptx)|
+|[DIS10\_WK3.pptx](Presentaties/DIS10_WK3.pptx) | [DIS10\_WK3.pdf](Presentaties/DIS10_WK3.pdf) | |
+|[DIS10\_WK5.pptx](Presentaties/DIS10_WK5.pptx) | [DIS10\_WK5.pdf](Presentaties/DIS10_WK5.pdf) |[Oefenopgaven\_week\_5.pdf](Opdrachten/Extra_opgaven_WK5.pdf) |
+| [DIS10\_WK6.pptx](Presentaties/DIS10_WK6.pptx) | [DIS10\_WK6.pdf](Presentaties/DIS10_WK6.pdf) |[Oefenopgaven\_week\_6.pdf](Opdrachten/Extra_opgaven_WK6.pdf), [Filter\_types\_WK6.pptx](Presentaties/Filter_types_WK6.pptx)|
 | [DIS10\_Poster\_WK8\_ER4A.drawio](Presentaties/DIS10_WK8_ER4A.zip) |  | www.draw.io. Vul deze poster zelf aan met eventueel ontbrekende onderdelen of verdere detaillering. |
 | [DIS10\_WK4\_3.pptx](Presentaties/DIS10_WK4_3.pptx) | [DIS10\_WK4\_3.pdf](Presentaties/DIS10_WK4_3.pdf) |  |
 | | [DIS10\_WK4\_4.pdf](Presentaties/DIS10_WK4_4.pdf) |  |

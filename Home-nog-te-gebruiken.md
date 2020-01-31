@@ -1,5 +1,12 @@
 # DIS10 - Digitale Systemen 1
 
+|Powerpoint|PDF|Overig|
+| | | , [Presentatie\_Uitwerkingen\_WK1.pdf](Presentaties/Presentatie_Uitwerkingen_WK1.pdf)|
+| | | |
+| | | [Uitwerking\_Opg\_3.9.pdf](Presentaties/Uitwerking_Opg_3.9.pdf)|
+| | | , [Uitwerkingen_Oefenopgaven\_week\_5.pdf](Opdrachten/Extra_opgaven_WK5_uitwerkingen.pdf)|
+| | | , [Oefenopgaven\_week\_6\_uitwerkingen.pdf](Opdrachten/Extra_opgaven_WK6_uitwerkingen.pdf)|
+
 ## Verslag eisen
 
 - [DIS10\_Verslag\_Eisen.pdf](Verslag/DIS10_Verslag_Eisen.pdf) om dubbelzijdig af te drukken.
