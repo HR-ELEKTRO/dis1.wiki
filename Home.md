@@ -22,7 +22,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 
 |Powerpoint|PDF|Overig|
 |---|---|---|
-|[DIS10\_WK1.pptx](Presentaties/DIS10_WK1.pptx) | [DIS10\_WK1.pdf](Presentaties/DIS10_WK1.pdf) | [Oefenopgaven\_week\_1.pdf](Opdrachten/Extra_opgaven_WK1.pdf), [Uitleg over aliasing](https://htmlpreview.github.io/?https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Presentaties/aliasing_demo/nyquist_demo.html), [fftplot.m](Presentaties/aliasing_demo/fftplot.m), |
+|[DIS10\_WK1.pptx](Presentaties/DIS10_WK1.pptx) | [DIS10\_WK1.pdf](Presentaties/DIS10_WK1.pdf) | [Oefenopgaven\_week\_1.pdf](Opdrachten/Extra_opgaven_WK1.pdf), [Positieve en negatieve frequentie phasors demo uit de les](https://dspfirst.gatech.edu/chapters/03spect/demos/phasors/index.html), [Aliasing demo uit de les: con2dis](http://dspfirst.gatech.edu/matlab/), [Extra uitleg over aliasing](https://htmlpreview.github.io/?https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Presentaties/aliasing_demo/nyquist_demo.html), [fftplot.m](Presentaties/aliasing_demo/fftplot.m), |
 |[DIS10\_WK2.pptx](Presentaties/DIS10_WK2.pptx) | [DIS10\_WK2.pdf](Presentaties/DIS10_WK2.pdf) |           |
 |[DIS10\_WK3.pptx](Presentaties/DIS10_WK3.pptx) | [DIS10\_WK3.pdf](Presentaties/DIS10_WK3.pdf) | |
 |[DIS10\_WK5.pptx](Presentaties/DIS10_WK5.pptx) | [DIS10\_WK5.pdf](Presentaties/DIS10_WK5.pdf) |[Oefenopgaven\_week\_5.pdf](Opdrachten/Extra_opgaven_WK5.pdf) |
@@ -65,6 +65,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 
 ## Extra studiemateriaal
 
+- Eenvoudige uitleg van de formule van Euler: [e tot de pi i voor dummies](https://www.youtube.com/watch?v=-dhHrg-KbJ0).
 - [Fixed-point_berekeningen.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Fixed-point_berekeningen.pdf) om dubbelzijdig af te drukken.
 - [Fixed-point_berekeningen\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Fixed-point_berekeningen_ebook.pdf) om online te bekijken.
 - Een handig programma genaamd SerialPlot om de waarden die via de UART naar de pc gestuurd worden real-time in een grafiek te plotten: [https://hackaday.io/project/5334-serialplot-realtime-plotting-software](https://hackaday.io/project/5334-serialplot-realtime-plotting-software).
