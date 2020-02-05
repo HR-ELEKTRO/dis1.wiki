@@ -69,6 +69,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 - [Fixed-point_berekeningen.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Fixed-point_berekeningen.pdf) om dubbelzijdig af te drukken.
 - [Fixed-point_berekeningen\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Fixed-point_berekeningen_ebook.pdf) om online te bekijken.
 - Een handig programma genaamd SerialPlot om de waarden die via de UART naar de pc gestuurd worden real-time in een grafiek te plotten: [https://hackaday.io/project/5334-serialplot-realtime-plotting-software](https://hackaday.io/project/5334-serialplot-realtime-plotting-software).
+- [Antwoorden boek Digitale signaalbewerking in het Zweeds.](http://www.cse.chalmers.se/~svenk/dig_sign/exempel/lf_facit.pdf)
 
 # Herkansing DIS10
 
