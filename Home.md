@@ -27,9 +27,9 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 | [DIS10\_WK3.pdf](Presentaties/DIS10_WK3.pdf) | [Presentatie Uitwerkingen WK3.pdf](Presentaties/Presentatie_Uitwerkingen_WK3.pdf) |
 | [DIS10\_WK5.pdf](Presentaties/DIS10_WK5.pdf) |[Oefenopgaven\_week\_5.pdf](Opdrachten/Oefenopgaven_WK5.pdf), [Oefenopgaven_WK5_antwoorden.pdf](Opdrachten/Oefenopgaven_WK5_antwoorden.pdf), [Oefenopgaven_WK5_uitwerkingen.pdf](Opdrachten/Oefenopgaven_WK5_uitwerkingen.pdf), [WK5_H4_uitwerkingen.pdf](Opdrachten/WK5_H4_uitwerkingen.pdf) |
 | [DIS10\_WK6.pdf](Presentaties/DIS10_WK6.pdf) |[Oefenopgaven\_week\_6.pdf](Opdrachten/Oefenopgaven_WK6.pdf), [Oefenopgaven_WK6_antwoorden.pdf](Opdrachten/Oefenopgaven_WK6_antwoorden.pdf), [Filter\_types\_WK6.pdf](Presentaties/Filter_types_WK6.pdf), [Oefenopgaven_WK6_uitwerkingen.pdf](Opdrachten/Oefenopgaven_WK6_uitwerkingen.pdf), [WK6_H4_uitwerkingen.pdf](Opdrachten/WK6_H4_uitwerkingen.pdf)|
-| [DIS10\_Poster\_WK8\_ER4A.drawio](Presentaties/DIS10_WK8_ER4A.zip) | www.draw.io. Vul deze poster zelf aan met eventueel ontbrekende onderdelen of verdere detaillering. |
-| [DIS10\_WK4\_3.pdf](Presentaties/DIS10_WK4_3.pdf) |  |
-| [DIS10\_WK4\_4.pdf](Presentaties/DIS10_WK4_4.pdf) |  |
+| | |
+| [DIS10\_WK4\_3.pdf](Presentaties/DIS10_WK4_3.pdf) | |
+| [DIS10\_WK4\_4.pdf](Presentaties/DIS10_WK4_4.pdf) | |
 | [DIS10\_WK4\_5.pdf](Presentaties/DIS10_WK4_5.pdf) | |
 
 ## Formuleblad
@@ -50,19 +50,22 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 | 2 | Notch-filterontwerp en realisatie | [DIS10\_Matlab\_opdracht\_2.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2.pdf)|[DIS10\_Matlab\_opdracht\_2\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2_ebook.pdf)|[inputsound.mat](Opdrachten/Matlab_Opdrachten/inputsound.mat),  [dsp_assign.p](Opdrachten/Matlab_Opdrachten/dsp_assign.p), [calcparam.p](Opdrachten/Matlab_Opdrachten/calcparam.p), [addfade.p](Opdrachten/Matlab_Opdrachten/addfade.p)|
 
 ## Hardware opdrachten
+
+De hardware opdrachten kunnen dit jaar helaas niet in het lab worden uitgevoerd en moeten noodgedwongen thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een aantal programma's: Matlab, Qt Creator, Soundcard Oscilloscope en VB-CABLE Virtual Audio Device. Een installatiehandleiding vind je [hier](install.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
+
 | # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
 |---|-------|------------------|--------------------|--------------------|
-| 0 | Introductie |[DIS10\_Hardware\_opdracht\_0.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_0.pdf)|[DIS10\_Hardware\_opdracht\_0\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_0_ebook.pdf)||
-| 1 | Input, output en echo |[DIS10\_Hardware\_opdracht\_1.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1.pdf)|[DIS10\_Hardware\_opdracht\_1\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1_ebook.pdf)|[line_in_2_line_out.zip](Opdrachten/Hardware_Opdrachten/line_in_2_line_out.zip)|
-| 2 | FIR-filters |[DIS10\_Hardware\_opdracht\_2.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2.pdf)|[DIS10\_Hardware\_opdracht\_2\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_ebook.pdf)|[DIS10_Klas_A_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_Filterspecs.pdf), [DIS10_Klas_B_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_Filterspecs.pdf)|
-| 3 | IIR-filters |[DIS10\_Hardware\_opdracht\_3.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3.pdf)|[DIS10\_Hardware\_opdracht\_3\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_ebook.pdf)|[DIS10_Klas_A_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_Filterspecs.pdf), [DIS10_Klas_B_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_Filterspecs.pdf)|
-| 4 | Temperatuur-Regelaar |[DIS10\_Hardware\_opdracht\_4.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4.pdf)|[DIS10\_Hardware\_opdracht\_4\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_ebook.pdf)|[temperatuurregelaar.zip](Opdrachten/Hardware_Opdrachten/temperatuurregelaar.zip)|
-| 5 | Pingpong-Regelaar |[DIS10\_Hardware\_opdracht\_5.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5.pdf)|[DIS10\_Hardware\_opdracht\_5\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_ebook.pdf)|[pingpong.zip](Opdrachten/Hardware_Opdrachten/pingpong.zip), [DIS10_Klas_A_PID_specs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_PID_specs.pdf), [DIS10_Klas_B_PID_specs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_PID_specs.pdf)|
+| 0 | Introductie DIS10\_Hardware\_opdracht\_0.pdf|DIS10\_Hardware\_opdracht\_0\_ebook.pdf||
+| 1 | Input, output en echo |DIS10\_Hardware\_opdracht\_1.pdf|DIS10\_Hardware\_opdracht\_1\_ebook.pdf||
+| 2 | FIR-filters |DIS10\_Hardware\_opdracht\_2.pdf|DIS10\_Hardware\_opdracht\_2\_ebook.pdf||
+| 3 | IIR-filters |DIS10\_Hardware\_opdracht\_3.pdf|DIS10\_Hardware\_opdracht\_3\_ebook.pdf||
+| 4 | Temperatuur-Regelaar |DIS10\_Hardware\_opdracht\_4.pdf|DIS10\_Hardware\_opdracht\_4\_ebook.pdf|(Opdrachten/Hardware_Opdrachten/temperatuurregelaar.zip)|
+| 5 | Pingpong-Regelaar |DIS10\_Hardware\_opdracht\_5.pdf|DIS10\_Hardware\_opdracht\_5\_ebook.pdf||
 
 ## Verslag eisen
 
-- [DIS10\_Verslag\_Eisen.pdf](Verslag/DIS10_Verslag_1_Eisen.pdf) om dubbelzijdig af te drukken.
-- [DIS10\_Verslag\_Eisen\_ebook.pdf](Verslag/DIS10_Verslag_1_Eisen_ebook.pdf) om online te bekijken.
+- [DIS10\_Verslag\_1\_Eisen.pdf](Verslag/DIS10_Verslag_1_Eisen.pdf) om dubbelzijdig af te drukken.
+- [DIS10\_Verslag\_1\_Eisen\_ebook.pdf](Verslag/DIS10_Verslag_1_Eisen_ebook.pdf) om online te bekijken.
 
 *... eisen voor verslag 2 volgen nog ...*
 
