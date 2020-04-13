@@ -55,10 +55,10 @@ De hardware opdrachten kunnen dit jaar helaas niet in het lab worden uitgevoerd 
 
 | # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
 |---|-------|------------------|--------------------|--------------------|
-| 0 | Introductie DIS10\_Hardware\_opdracht\_0.pdf|DIS10\_Hardware\_opdracht\_0\_ebook.pdf|||
-| 1 | Input, output en echo |DIS10\_Hardware\_opdracht\_1.pdf|DIS10\_Hardware\_opdracht\_1\_ebook.pdf||
-| 2 | FIR-filters |DIS10\_Hardware\_opdracht\_2.pdf|DIS10\_Hardware\_opdracht\_2\_ebook.pdf||
-| 3 | IIR-filters |DIS10\_Hardware\_opdracht\_3.pdf|DIS10\_Hardware\_opdracht\_3\_ebook.pdf||
+| 0 | Introductie |[DIS10\_Hardware\_opdracht\_0.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_0.pdf)|[DIS10\_Hardware\_opdracht\_0\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_0_ebook.pdf)||
+| 1 | Input, output en echo |[DIS10\_Hardware\_opdracht\_1.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1.pdf)|[DIS10\_Hardware\_opdracht\_1\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1_ebook.pdf)|[audio_in_2_out.zip](Opdrachten/Hardware_Opdrachten/audio_in_2_out)|
+| 2 | FIR-filters |[DIS10\_Hardware\_opdracht\_2.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2.pdf)|[DIS10\_Hardware\_opdracht\_2\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_ebook.pdf)||
+| 3 | IIR-filters |[DIS10\_Hardware\_opdracht\_3.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3.pdf)|[DIS10\_Hardware\_opdracht\_3\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_ebook.pdf)||
 | 4 | Temperatuur-Regelaar |DIS10\_Hardware\_opdracht\_4.pdf|DIS10\_Hardware\_opdracht\_4\_ebook.pdf||
 | 5 | Pingpong-Regelaar |DIS10\_Hardware\_opdracht\_5.pdf|DIS10\_Hardware\_opdracht\_5\_ebook.pdf||
 
@@ -86,8 +86,8 @@ Het theoretische deel kan herkanst worden door deel te nemen aan het herkansings
 | # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
 |---|-------|------------------|--------------------|--------------------|
 | 1 | Notch FIR-filter en echo IIR-filter |[DIS10\_Matlab\_Opdracht\_H1.pdf](Opdrachten/Matlab_Herkansing_Opdrachten/DIS10_Matlab_Opdracht_H1.pdf)|[DIS10\_Matlab\_Opdracht\_H1\_ebook.pdf](Opdrachten/Matlab_Herkansing_Opdrachten/DIS10_Matlab_Opdracht_H1_ebook.pdf)|[dsp_assign.p](Opdrachten/Matlab_Herkansing_Opdrachten/dsp_assign.p) [addfade.p](Opdrachten/Matlab_Herkansing_Opdrachten/addfade.p) [calcparam.p](Opdrachten/Matlab_Herkansing_Opdrachten/calcparam.p) [inputsound.mat](Opdrachten/Matlab_Herkansing_Opdrachten/inputsound.mat)|
-| 2 | filters |[DIS10\_Hardware\_Opdracht\_H2.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_H2.pdf)|[DIS10\_Hardware\_Opdracht\_H2\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_H2_ebook.pdf)||
-| 3 | regelaar |[DIS10\_Hardware\_Opdracht\_H3.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_H3.pdf)|[DIS10\_Hardware\_Opdracht\_H3\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_H3_ebook.pdf)||
+| 2 | filters |DIS10\_Hardware\_Opdracht\_H2.pdf|DIS10\_Hardware\_Opdracht\_H2\_ebook.pdf||
+| 3 | regelaar |DIS10\_Hardware\_Opdracht\_H3.pdf|DIS10\_Hardware\_Opdracht\_H3\_ebook.pdf||
 
 ## Verslag herkansing eisen
 
