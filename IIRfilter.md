@@ -60,6 +60,7 @@ Het .fda-bestand dat in MATLAB kan worden geopend, is hier te vinden: [filter2.f
 De belangrijkste onderdelen van dit headerbestand worden hieronder weergegeven:
 
 ```
+#!C
 /*
  * Discrete-Time IIR Filter (real)
  * -------------------------------
@@ -100,4 +101,3 @@ Als we de gegenereerde coëfficiënten te vinden in [filter2.h](filter2.h) omzet
 ![](filter2_out.png)
 
 De frequentieoverdracht is (bijna) exact gelijk aan de implementatie met floating-point getallen.
-
