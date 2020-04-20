@@ -56,7 +56,7 @@ De hardware opdrachten kunnen dit jaar helaas niet in het lab worden uitgevoerd 
 | # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
 |---|-------|------------------|--------------------|--------------------|
 | 0 | Introductie |[DIS10\_Hardware\_opdracht\_0.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_0.pdf)|[DIS10\_Hardware\_opdracht\_0\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_0_ebook.pdf)||
-| 1 | Input, output en echo |[DIS10\_Hardware\_opdracht\_1.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1.pdf)|[DIS10\_Hardware\_opdracht\_1\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1_ebook.pdf)|[audio_in_2_out.zip](Opdrachten/Hardware_Opdrachten/audio_in_2_out)|
+| 1 | Input, output en echo |[DIS10\_Hardware\_opdracht\_1.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1.pdf)|[DIS10\_Hardware\_opdracht\_1\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1_ebook.pdf)|[audio_in_2_out.zip](Opdrachten/Hardware_Opdrachten/audio_in_2_out.zip)|
 | 2 | FIR-filters |[DIS10\_Hardware\_opdracht\_2.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2.pdf)|[DIS10\_Hardware\_opdracht\_2\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_ebook.pdf)||
 | 3 | IIR-filters |[DIS10\_Hardware\_opdracht\_3.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3.pdf)|[DIS10\_Hardware\_opdracht\_3\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_ebook.pdf)||
 | 4 | Temperatuur-Regelaar |DIS10\_Hardware\_opdracht\_4.pdf|DIS10\_Hardware\_opdracht\_4\_ebook.pdf||
