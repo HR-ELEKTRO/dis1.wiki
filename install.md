@@ -8,7 +8,7 @@ We gaan ervan uit dat je Matlab al op je pc hebt geïnstalleerd. Als dit niet he
 
 ## Qt Creator
 
-We gebruiken Qt Creator om audio DSP software in C op de pc te ontwikkelen. We gebruiken de open source variant. De online installer kun je downloaden van: https://www.qt.io/download-open-source. Gebruik de knop onderaan de pagina:
+We gebruiken Qt Creator om audio DSP software in C op de pc te ontwikkelen. We gebruiken de open source variant. De online installer kun je downloaden van: https://www.qt.io/download-open-source. Gebruik de knop die helemaal onderaan die pagina te vinden is. Die knop ziet er zo uit:
 
 ![](Qt01.png)
 
