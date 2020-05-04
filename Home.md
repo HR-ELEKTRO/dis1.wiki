@@ -35,12 +35,15 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 ## Formuleblad
 - [DIS10\_Formuleblad.pdf](DIS10_Formuleblad.pdf)
 
-## Oefentoetsen
+## Toetsen
 
-- [DIS10\_Oefentoets.pdf](Opdrachten/DIS10_Oefentoets.pdf)
-- [DIS10\_Oefentoets\_uitwerkingen.pdf](Opdrachten/DIS10_Oefentoets_uitwerkingen.pdf)
-- [DIS10\_toets\_T3\_2018-2019.pdf](Opdrachten/DIS10_toets_T3_2018-2019.pdf)
-- [DIS10\_toets\_T3\_2018-2019\_uitwerkingen.pdf](Opdrachten/DIS10_toets_T3_2018-2019_uitwerkingen.pdf)
+- [DIS10\_Oefentoets.pdf](Toetsen/DIS10_Oefentoets.pdf)
+- [DIS10\_Oefentoets\_uitwerkingen.pdf](Toetsen/DIS10_Oefentoets_uitwerkingen.pdf)
+- [DIS10\_toets\_T3\_2018-2019.pdf](Toetsen/DIS10_toets_T3_2018-2019.pdf)
+- [DIS10\_toets\_T3\_2018-2019\_uitwerkingen.pdf](Toetsen/DIS10_toets_T3_2018-2019_uitwerkingen.pdf)
+- [DIS10\_toets\_T3\_2019-2020.pdf](Toetsen/DIS10_toets_T3_2019-2020.pdf)
+- [DIS10\_toets\_T3\_2019-2020\_uitwerkingen.pdf](Toetsen/DIS10_toets_T3_2019-2020_uitwerkingen.pdf) met bijbehorende Excel file: [DIS10_toets_T3_2019_2020.xlsx](Toetsen/DIS10_toets_T3_2019_2020.xlsx)
+
 
 ## Matlab opdrachten
 
