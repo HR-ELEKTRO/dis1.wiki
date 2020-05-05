@@ -27,7 +27,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 | [DIS10\_WK3.pdf](Presentaties/DIS10_WK3.pdf) | [Presentatie Uitwerkingen WK3.pdf](Presentaties/Presentatie_Uitwerkingen_WK3.pdf) |
 | [DIS10\_WK5.pdf](Presentaties/DIS10_WK5.pdf) |[Oefenopgaven\_week\_5.pdf](Opdrachten/Oefenopgaven_WK5.pdf), [Oefenopgaven_WK5_antwoorden.pdf](Opdrachten/Oefenopgaven_WK5_antwoorden.pdf), [Oefenopgaven_WK5_uitwerkingen.pdf](Opdrachten/Oefenopgaven_WK5_uitwerkingen.pdf), [WK5_H4_uitwerkingen.pdf](Opdrachten/WK5_H4_uitwerkingen.pdf) |
 | [DIS10\_WK6.pdf](Presentaties/DIS10_WK6.pdf) |[Oefenopgaven\_week\_6.pdf](Opdrachten/Oefenopgaven_WK6.pdf), [Oefenopgaven_WK6_antwoorden.pdf](Opdrachten/Oefenopgaven_WK6_antwoorden.pdf), [Filter\_types\_WK6.pdf](Presentaties/Filter_types_WK6.pdf), [Oefenopgaven_WK6_uitwerkingen.pdf](Opdrachten/Oefenopgaven_WK6_uitwerkingen.pdf), [WK6_H4_uitwerkingen.pdf](Opdrachten/WK6_H4_uitwerkingen.pdf)|
-| | |
+| [DIS10_WK4_1.pdf](Presentaties/DIS10_WK4_1.pdf) |  |
 | [DIS10\_WK4\_3.pdf](Presentaties/DIS10_WK4_3.pdf) | |
 | [DIS10\_WK4\_4.pdf](Presentaties/DIS10_WK4_4.pdf) | |
 | [DIS10\_WK4\_5.pdf](Presentaties/DIS10_WK4_5.pdf) | |
