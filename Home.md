@@ -60,7 +60,7 @@ De hardware opdrachten kunnen dit jaar helaas niet in het lab worden uitgevoerd 
 |---|-------|------------------|--------------------|--------------------|
 | 0 | Introductie |[DIS10\_Hardware\_opdracht\_0.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_0.pdf)|[DIS10\_Hardware\_opdracht\_0\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_0_ebook.pdf)||
 | 1 | Input, output en echo |[DIS10\_Hardware\_opdracht\_1.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1.pdf)|[DIS10\_Hardware\_opdracht\_1\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1_ebook.pdf)|[audio_in_2_out.zip](Opdrachten/Hardware_Opdrachten/audio_in_2_out.zip)|
-| 2 | FIR-filters |[DIS10\_Hardware\_opdracht\_2.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2.pdf)|[DIS10\_Hardware\_opdracht\_2\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_ebook.pdf)||
+| 2 | FIR-filters |[DIS10\_Hardware\_opdracht\_2.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2.pdf)|[DIS10\_Hardware\_opdracht\_2\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_ebook.pdf)|[DIS10_Klas_A_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_Filterspecs.pdf) en [DIS10_Klas_B_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_Filterspecs.pdf) |
 | 3 | IIR-filters |[DIS10\_Hardware\_opdracht\_3.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3.pdf)|[DIS10\_Hardware\_opdracht\_3\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_ebook.pdf)||
 | 4 | Temperatuur-Regelaar |DIS10\_Hardware\_opdracht\_4.pdf|DIS10\_Hardware\_opdracht\_4\_ebook.pdf||
 | 5 | Pingpong-Regelaar |DIS10\_Hardware\_opdracht\_5.pdf|DIS10\_Hardware\_opdracht\_5\_ebook.pdf||
@@ -69,8 +69,8 @@ De hardware opdrachten kunnen dit jaar helaas niet in het lab worden uitgevoerd 
 
 - [DIS10\_Verslag\_1\_Eisen.pdf](Verslag/DIS10_Verslag_1_Eisen.pdf) om dubbelzijdig af te drukken.
 - [DIS10\_Verslag\_1\_Eisen\_ebook.pdf](Verslag/DIS10_Verslag_1_Eisen_ebook.pdf) om online te bekijken.
-
-*... eisen voor verslag 2 volgen nog ...*
+- [DIS10\_Verslag\_2\_Eisen.pdf](Verslag/DIS10_Verslag_2_Eisen.pdf) om dubbelzijdig af te drukken.
+- [DIS10\_Verslag\_2\_Eisen\_ebook.pdf](Verslag/DIS10_Verslag_2_Eisen_ebook.pdf) om online te bekijken.
 
 ## Extra studiemateriaal
 
