@@ -94,7 +94,7 @@ const int16_T DEN[3] = {
 
 Het commentaar suggereert dat de tellercoëfficiënten zijn gecodeerd in s16.17 fixed-point notatie en dat de noemercoëfficiënten zijn gecodeerd in s16.14 fixed-point notatie. Daarom moet de optellingen van de vermenigvuldigingen met de tellers drie bits naar rechts worden verschoven voordat de vermenigvuldigingen met de noemers ervan af worden afgetrokken (de binaire punten moeten correct zijn uitgelijnd voordat er kan worden opgeteld of afgetrokken). Het implementeren van dit filter leidt echter ook **niet** tot het juiste gedrag!
 
-Als we de gegenereerde coëfficiënten te vinden in [filter2.h](filter2.h) omzetten naar fixed-point notatie, ontdekken we dat **alle coëfficiënten in s16.14-notatie staan**. Het op deze manier implementeren van de fixed-point berekeningen resulteert in een filter dat wel werkt zoals verwacht. De vereiste output en de daadwerkelijke output worden hieronder weergegeven.
+Als we de gegenereerde floating-point coëfficiënten te vinden in [filter1.h](filter1.h) zelf omzetten naar fixed-point notatie, ontdekken we dat **alle coëfficiënten in s16.14-notatie staan**. Het op deze manier implementeren van de fixed-point berekeningen resulteert in een filter dat wel werkt zoals verwacht. De vereiste output en de daadwerkelijke output worden hieronder weergegeven.
 
 ![](filter2_design.png)
 
