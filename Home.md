@@ -62,8 +62,9 @@ De hardware opdrachten kunnen dit jaar helaas niet in het lab worden uitgevoerd 
 | 1 | Input, output en echo |[DIS10\_Hardware\_opdracht\_1.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1.pdf)|[DIS10\_Hardware\_opdracht\_1\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1_ebook.pdf)|[audio_in_2_out.zip](Opdrachten/Hardware_Opdrachten/audio_in_2_out.zip)|
 | 2 | FIR-filters |[DIS10\_Hardware\_opdracht\_2.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2.pdf)|[DIS10\_Hardware\_opdracht\_2\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_ebook.pdf)|[DIS10_Klas_A_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_Filterspecs.pdf) en [DIS10_Klas_B_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_Filterspecs.pdf) |
 | 3 | IIR-filters |[DIS10\_Hardware\_opdracht\_3.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3.pdf)|[DIS10\_Hardware\_opdracht\_3\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_ebook.pdf)| [DIS10_Klas_A_IIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_IIR_Filterspecs.pdf) en [DIS10_Klas_B_IIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_IIR_Filterspecs.pdf) |
-| 4 | Temperatuur-Regelaar |[DIS10\_Hardware\_opdracht\_4.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4.pdf)|[DIS10\_Hardware\_opdracht\_4\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_ebook.pdf)|[TempWeerstand.zip](Opdrachten/Hardware_Opdrachten/TempWeerstand.zip)|
-| 5 | Pingpong-Regelaar |DIS10\_Hardware\_opdracht\_5.pdf|DIS10\_Hardware\_opdracht\_5\_ebook.pdf||
+| 4 | Temperatuur-regelaar |[DIS10\_Hardware\_opdracht\_4.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4.pdf)|[DIS10\_Hardware\_opdracht\_4\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_ebook.pdf)|[TempWeerstand.zip](Opdrachten/Hardware_Opdrachten/TempWeerstand.zip)|
+| 5a | Temperatuur-regelaar-2 |[DIS10\_Hardware\_opdracht\_5\_thuis.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_thuis.pdf)|[DIS10\_Hardware\_opdracht\_5\_thuis\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_thuis_ebook.pdf)|[TempWeerstand.zip](Opdrachten/Hardware_Opdrachten/TempWeerstand.zip)|
+| 5a | Pingpong-regelaar |[DIS10\_Hardware\_opdracht\_5\_school.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_school.pdf)|[DIS10\_Hardware\_opdracht\_5\_school\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_school_ebook.pdf)|[pingpong.zip](Opdrachten/Hardware_Opdrachten/pingpong.zip)|
 
 ## Verslag eisen
 
@@ -83,7 +84,7 @@ De hardware opdrachten kunnen dit jaar helaas niet in het lab worden uitgevoerd 
 
 # Herkansing DIS10
 
-Het theoretische deel kan herkanst worden door deel te nemen aan het herkansingstentamen in week HT3. Het praktische deel kan herkanst worden door 3 herkansingsopdrachten te maken.
+Het theoretische deel kan herkanst worden door deel te nemen aan het herkansingstentamen in week HT3. Beide praktische delen kunnen herkanst worden door de betreffende herkansingsopdrachten te maken.
 
 ## Herkansingsopdrachten
 
@@ -91,7 +92,7 @@ Het theoretische deel kan herkanst worden door deel te nemen aan het herkansings
 |---|-------|------------------|--------------------|--------------------|
 | 1 | Notch FIR-filter en echo IIR-filter |DIS10\_Matlab\_Opdracht\_H1.pdf|DIS10\_Matlab\_Opdracht\_H1\_ebook.pdf||
 | 2 | filters |DIS10\_Hardware\_Opdracht\_H2.pdf|DIS10\_Hardware\_Opdracht\_H2\_ebook.pdf||
-| 3 | regelaar |DIS10\_Hardware\_Opdracht\_H3.pdf|DIS10\_Hardware\_Opdracht\_H3\_ebook.pdf||
+|  | regelaar |DIS10\_Hardware\_Opdracht\_H3.pdf|DIS10\_Hardware\_Opdracht\_H3\_ebook.pdf||
 
 ## Verslag herkansing eisen
 
