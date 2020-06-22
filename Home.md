@@ -81,6 +81,7 @@ De hardware opdrachten kunnen dit jaar helaas niet in het lab worden uitgevoerd 
 - [Fixed-point_berekeningen\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Fixed-point_berekeningen_ebook.pdf) om online te bekijken.
 - Extra informatie over [het ontwikkelen van een IIR-filter met een fixed-point implementatie](https://bitbucket.org/HR_ELEKTRO/dis10/wiki/IIRfilter.md).
 - Een handig programma genaamd SerialPlot om de waarden die via de UART naar de pc gestuurd worden real-time in een grafiek te plotten: [https://hackaday.io/project/5334-serialplot-realtime-plotting-software](https://hackaday.io/project/5334-serialplot-realtime-plotting-software).
+- Extra tips en tricks voor het ontwikkelen van een PID-regelaar: [PID_tips_tricks.pdf](Opdrachten/Hardware_Opdrachten/PID_tips_tricks.pdf).
 
 # Herkansing DIS10
 
