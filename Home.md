@@ -91,7 +91,7 @@ Het theoretische deel kan herkanst worden door deel te nemen aan het herkansings
 
 | # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
 |---|-------|------------------|--------------------|--------------------|
-| 1 | Notch FIR-filter en echo IIR-filter |DIS10\_Matlab\_Opdracht\_H1.pdf|DIS10\_Matlab\_Opdracht\_H1\_ebook.pdf||
+| 1 | Notch FIR-filter en echo IIR-filter | [DIS10\_Matlab\_Opdracht\_H1.pdf](Opdrachten/Matlab_Herkansing_Opdrachten/DIS10_Matlab_Opdracht_H1.pdf) | [DIS10\_Matlab\_Opdracht\_H1\_ebook.pdf](Opdrachten/Matlab_Herkansing_Opdrachten/DIS10_Matlab_Opdracht_H1_ebook.pdf) |[dsp_assign.p](Opdrachten/Matlab_Herkansing_Opdrachten/dsp_assign.p) [addfade.p](Opdrachten/Matlab_Herkansing_Opdrachten/addfade.p) [calcparam.p](Opdrachten/Matlab_Herkansing_Opdrachten/calcparam.p) [inputsound.mat](Opdrachten/Matlab_Herkansing_Opdrachten/inputsound.mat)|
 | 2 | filters |DIS10\_Hardware\_Opdracht\_H2.pdf|DIS10\_Hardware\_Opdracht\_H2\_ebook.pdf||
 |  | regelaar |DIS10\_Hardware\_Opdracht\_H3.pdf|DIS10\_Hardware\_Opdracht\_H3\_ebook.pdf||
 
