@@ -97,4 +97,7 @@ Het theoretische deel kan herkanst worden door deel te nemen aan het herkansings
 
 ## Verslag herkansing eisen
 
-*... volgt nog ...*
+- [DIS10\_Verslag\_1\_Herk\_Eisen.pdf](Verslag/DIS10_Verslag_1_Herk_Eisen.pdf) om dubbelzijdig af te drukken.
+- [DIS10\_Verslag\_1\_Herk\_Eisen\_ebook.pdf](Verslag/DIS10_Verslag_1_Herk_Eisen_ebook.pdf) om online te bekijken.
+- [DIS10\_Verslag\_2\_Herk\_Eisen.pdf](Verslag/DIS10_Verslag_2_Herk_Eisen.pdf) om dubbelzijdig af te drukken.
+- [DIS10\_Verslag\_2\_Herk\_Eisen\_ebook.pdf](Verslag/DIS10_Verslag_2_Herk_Eisen_ebook.pdf) om online te bekijken.
