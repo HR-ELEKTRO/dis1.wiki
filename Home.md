@@ -1,5 +1,3 @@
-# DIS10 - Digitale Systemen 1
-
 Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om studiemateriaal voor de cursus "DIS10 - Digitale Systemen 1" te verspreiden.
 
 **Let op! Deze wiki is nog niet (geheel) bijgewerkt voor studiejaar 2020-2021.**
@@ -19,7 +17,13 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinden:
 
-*... volgt nog ...*
+|PDF|Overig|
+|---|---|
+| [DIS10\_WK1.pdf](Presentaties/DIS10_WK1.pdf) | [Presentatie\_Uitwerkingen\_WK1.pdf](Presentaties/Presentatie_Uitwerkingen_WK1.pdf), [Oefenopgaven\_week\_1.pdf](Opdrachten/Oefenopgaven_WK1.pdf), [Oefenopgaven\_week\_1\_uitwerkingen.pdf](Opdrachten/Oefenopgaven_WK1_uitwerkingen.pdf), [Positieve en negatieve frequentie phasors demo uit de les](https://dspfirst.gatech.edu/chapters/03spect/demos/phasors/index.html), [Aliasing demo uit de les: con2dis](http://dspfirst.gatech.edu/matlab/), [Extra uitleg over aliasing](https://htmlpreview.github.io/?https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Presentaties/aliasing_demo/nyquist_demo.html), [fftplot.m](Presentaties/aliasing_demo/fftplot.m), |
+| rest | * ... volgt nog ... * |
+
+## Huiswerk
+- [Huiswerk\Huiswerk\_W1.pdf](Huiswerk_W1.pdf)
 
 ## Formuleblad
 - [DIS10\_Formuleblad.pdf](DIS10_Formuleblad.pdf)
