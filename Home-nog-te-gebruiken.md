@@ -13,8 +13,6 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 
 |PDF|Overig|
 |---|---|
-| [DIS10\_WK1.pdf](Presentaties/DIS10_WK1.pdf) | [Presentatie\_Uitwerkingen\_WK1.pdf](Presentaties/Presentatie_Uitwerkingen_WK1.pdf), [Oefenopgaven\_week\_1.pdf](Opdrachten/Oefenopgaven_WK1.pdf), [Oefenopgaven\_week\_1\_uitwerkingen.pdf](Opdrachten/Oefenopgaven_WK1_uitwerkingen.pdf), [Positieve en negatieve frequentie phasors demo uit de les](https://dspfirst.gatech.edu/chapters/03spect/demos/phasors/index.html), [Aliasing demo uit de les: con2dis](http://dspfirst.gatech.edu/matlab/), [Extra uitleg over aliasing](https://htmlpreview.github.io/?https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Presentaties/aliasing_demo/nyquist_demo.html), [fftplot.m](Presentaties/aliasing_demo/fftplot.m), |
-| [DIS10\_WK2.pdf](Presentaties/DIS10_WK2.pdf) |           |
 | [DIS10\_WK3.pdf](Presentaties/DIS10_WK3.pdf) | [Presentatie Uitwerkingen WK3.pdf](Presentaties/Presentatie_Uitwerkingen_WK3.pdf) |
 | [DIS10\_WK5.pdf](Presentaties/DIS10_WK5.pdf) |[Oefenopgaven\_week\_5.pdf](Opdrachten/Oefenopgaven_WK5.pdf), [Oefenopgaven_WK5_antwoorden.pdf](Opdrachten/Oefenopgaven_WK5_antwoorden.pdf), [Oefenopgaven_WK5_uitwerkingen.pdf](Opdrachten/Oefenopgaven_WK5_uitwerkingen.pdf), [WK5_H4_uitwerkingen.pdf](Opdrachten/WK5_H4_uitwerkingen.pdf) |
 | [DIS10\_WK6.pdf](Presentaties/DIS10_WK6.pdf) |[Oefenopgaven\_week\_6.pdf](Opdrachten/Oefenopgaven_WK6.pdf), [Oefenopgaven_WK6_antwoorden.pdf](Opdrachten/Oefenopgaven_WK6_antwoorden.pdf), [Filter\_types\_WK6.pdf](Presentaties/Filter_types_WK6.pdf), [Oefenopgaven_WK6_uitwerkingen.pdf](Opdrachten/Oefenopgaven_WK6_uitwerkingen.pdf), [WK6_H4_uitwerkingen.pdf](Opdrachten/WK6_H4_uitwerkingen.pdf)|
