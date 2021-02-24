@@ -27,10 +27,6 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 
 ## Matlab opdrachten
 
-| # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
-|---|-------|------------------|--------------------|--------------------|
-| 1 | Systeemresponsies en signaaltransformaties |[DIS10\_Matlab\_opdracht\_1.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1.pdf)|[DIS10\_Matlab\_opdracht\_1\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1_ebook.pdf)|[wannabe\_in\_la.wav](Opdrachten/Matlab_Opdrachten/wannabe_in_la.wav)|
-| 2 | Notch-filterontwerp en realisatie | [DIS10\_Matlab\_opdracht\_2.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2.pdf)|[DIS10\_Matlab\_opdracht\_2\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2_ebook.pdf)|[inputsound.mat](Opdrachten/Matlab_Opdrachten/inputsound.mat),  [dsp_assign.p](Opdrachten/Matlab_Opdrachten/dsp_assign.p), [calcparam.p](Opdrachten/Matlab_Opdrachten/calcparam.p), [addfade.p](Opdrachten/Matlab_Opdrachten/addfade.p)|
 
 ## Hardware opdrachten
 
@@ -48,8 +44,6 @@ De hardware opdrachten kunnen dit jaar helaas niet in het lab worden uitgevoerd 
 
 ## Verslag eisen
 
-- [DIS10\_Verslag\_1\_Eisen.pdf](Verslag/DIS10_Verslag_1_Eisen.pdf) om dubbelzijdig af te drukken.
-- [DIS10\_Verslag\_1\_Eisen\_ebook.pdf](Verslag/DIS10_Verslag_1_Eisen_ebook.pdf) om online te bekijken.
 - [DIS10\_Verslag\_2\_Eisen.pdf](Verslag/DIS10_Verslag_2_Eisen.pdf) om dubbelzijdig af te drukken.
 - [DIS10\_Verslag\_2\_Eisen\_ebook.pdf](Verslag/DIS10_Verslag_2_Eisen_ebook.pdf) om online te bekijken.
 
