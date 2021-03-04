@@ -19,7 +19,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 
 |PDF|Overig|
 |---|---|
-| [DIS10\_WK1.pdf](Presentaties/DIS10_WK1.pdf) | [Presentatie\_Uitwerkingen\_WK1.pdf](Presentaties/Presentatie_Uitwerkingen_WK1.pdf), [Oefenopgaven\_week\_1.pdf](Opdrachten/Oefenopgaven_WK1.pdf), [Oefenopgaven\_week\_1\_uitwerkingen.pdf](Opdrachten/Oefenopgaven_WK1_uitwerkingen.pdf), [Positieve en negatieve frequentie phasors demo uit de les](https://dspfirst.gatech.edu/chapters/03spect/demos/phasors/index.html), [Aliasing demo uit de les: con2dis](http://dspfirst.gatech.edu/matlab/), [Extra uitleg over aliasing](https://harrybroeders.bitbucket.io/DIS10/aliasing_demo/nyquist_demo.html), [fftplot.m](https://harrybroeders.bitbucket.io/DIS10/aliasing_demo/fftplot.m), |
+| [DIS10\_WK1.pdf](Presentaties/DIS10_WK1.pdf) | [Presentatie\_Uitwerkingen\_WK1.pdf](Presentaties/Presentatie_Uitwerkingen_WK1.pdf), [Oefenopgaven\_week\_1.pdf](Opgaven/Oefenopgaven_WK1.pdf), [Oefenopgaven\_week\_1\_uitwerkingen.pdf](Opgaven/Oefenopgaven_WK1_uitwerkingen.pdf), [Positieve en negatieve frequentie phasors demo uit de les](https://dspfirst.gatech.edu/chapters/03spect/demos/phasors/index.html), [Aliasing demo uit de les: con2dis](http://dspfirst.gatech.edu/matlab/), [Extra uitleg over aliasing](https://harrybroeders.bitbucket.io/DIS10/aliasing_demo/nyquist_demo.html), [fftplot.m](https://harrybroeders.bitbucket.io/DIS10/aliasing_demo/fftplot.m), |
 | [DIS10\_WK2.pdf](Presentaties/DIS10_WK2.pdf) | [Presentatie\_Uitwerkingen\_WK2.pdf](Presentaties/Presentatie_Uitwerkingen_WK2.pdf)|
 | [DIS10\_WK3.pdf](Presentaties/DIS10_WK3.pdf) | [Presentatie Uitwerkingen WK3.pdf](Presentaties/Presentatie_Uitwerkingen_WK3.pdf) |
 | rest | * ... volgt nog ... * |
