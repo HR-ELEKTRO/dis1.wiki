@@ -64,6 +64,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 
 - [Antwoorden boek Digitale signaalbewerking in het Zweeds.](http://www.cse.chalmers.se/~svenk/dig_sign/exempel/lf_facit.pdf)
 - Eenvoudige uitleg van de formule van Euler: [e tot de pi i voor dummies](https://www.youtube.com/watch?v=-dhHrg-KbJ0).
+- [Matlab Primer](MATLAB_2018b_primer.pdf)
 - *... volgt nog ...*
 
 # Herkansing DIS10
