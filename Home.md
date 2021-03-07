@@ -23,6 +23,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 | [DIS10\_WK2.pdf](Presentaties/DIS10_WK2.pdf) | [Presentatie\_Uitwerkingen\_WK2.pdf](Presentaties/Presentatie_Uitwerkingen_WK2.pdf)|
 | [DIS10\_WK3.pdf](Presentaties/DIS10_WK3.pdf) | [Presentatie Uitwerkingen WK3.pdf](Presentaties/Presentatie_Uitwerkingen_WK3.pdf) |
 | [DIS10\_WK5.pdf](Presentaties/DIS10_WK5.pdf) |[Presentatie\_Uitwerkingen\_WK5.pdf](Presentaties/Presentatie_Uitwerkingen_WK5.pdf), [Oefenopgaven\_week\_5.pdf](Opgaven/Oefenopgaven_WK5.pdf), [Oefenopgaven_WK5_antwoorden.pdf](Opgaven/Oefenopgaven_WK5_antwoorden.pdf), [Oefenopgaven_WK5_uitwerkingen.pdf](Opgaven/Oefenopgaven_WK5_uitwerkingen.pdf), [WK5_H4_uitwerkingen.pdf](Opgaven/WK5_H4_uitwerkingen.pdf) |
+| [DIS10\_WK6.pdf](Presentaties/DIS10_WK6.pdf) |[Oefenopgaven\_week\_6.pdf](Opgaven/Oefenopgaven_WK6.pdf), [Oefenopgaven_WK6_antwoorden.pdf](Opgaven/Oefenopgaven_WK6_antwoorden.pdf), [Filter\_types\_WK6.ppxs](Presentaties/Filter_types_WK6.ppsx), [Oefenopgaven_WK6_uitwerkingen.pdf](Opgaven/Oefenopgaven_WK6_uitwerkingen.pdf), [WK6_H4_uitwerkingen.pdf](Opgaven/WK6_H4_uitwerkingen.pdf)|
 | rest | * ... volgt nog ... * |
 
 ## Huiswerk
@@ -30,6 +31,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 - [Huiswerk\_WK2.pdf](Huiswerk/Huiswerk_WK2.pdf)
 - [Huiswerk\_WK3.pdf](Huiswerk/Huiswerk_WK3.pdf)
 - [Huiswerk\_WK5.pdf](Huiswerk/Huiswerk_WK5.pdf)
+- [Huiswerk\_WK6.pdf](Huiswerk/Huiswerk_WK6.pdf)
 
 ## Formuleblad
 - [DIS10\_Formuleblad.pdf](DIS10_Formuleblad.pdf)
