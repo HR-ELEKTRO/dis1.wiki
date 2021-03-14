@@ -67,7 +67,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 - [Antwoorden boek Digitale signaalbewerking in het Zweeds.](http://www.cse.chalmers.se/~svenk/dig_sign/exempel/lf_facit.pdf)
 - Eenvoudige uitleg van de formule van Euler: [e tot de pi i voor dummies](https://www.youtube.com/watch?v=-dhHrg-KbJ0).
 - [Matlab Primer](https://nl.mathworks.com/help/pdf_doc/matlab/learn_matlab.pdf)
-- Een eenvoudig Matlabscript om het effect van polen en nulpunten in het Z-vlak op de frequentieresponse te bekijken: [zpgui.m](https://bitbucket.org/HR_ELEKTRO/dis10/raw/master/Oefenopgaven_en_Huiswerk/progs/zpgui.m) en [plot_z_surface.m](https://bitbucket.org/HR_ELEKTRO/dis10/raw/master/Oefenopgaven_en_Huiswerk/progs/plot_z_surface.m). ![](new.gif)
+- Een eenvoudig Matlabscript om het effect van polen en nulpunten in het Z-vlak op de frequentieresponsie te bekijken: [zpgui.m](https://bitbucket.org/HR_ELEKTRO/dis10/raw/master/Oefenopgaven_en_Huiswerk/progs/zpgui.m) en [plot_z_surface.m](https://bitbucket.org/HR_ELEKTRO/dis10/raw/master/Oefenopgaven_en_Huiswerk/progs/plot_z_surface.m). ![](new.gif)
 - Een uitgebreid programma om digitale filters te ontwerpen: [http://www.micromodeler.com/dsp/](http://www.micromodeler.com/dsp/). ![](new.gif)
 - *... volgt nog ...*
 
