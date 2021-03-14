@@ -34,7 +34,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 - [Huiswerk\_WK6.pdf](Huiswerk/Huiswerk_WK6.pdf)
 
 ## Formuleblad
-- [formuleblad.pdf](formuleblad.pdf) ![](updated.gif)
+- [DIS10_Formuleblad.pdf](DIS10_Formuleblad.pdf) ![](updated.gif)
 
 ## Toetsen
 
