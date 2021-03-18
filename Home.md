@@ -22,7 +22,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 | [DIS10\_WK1.pdf](Presentaties/DIS10_WK1.pdf) | [Presentatie\_Uitwerkingen\_WK1.pdf](Presentaties/Presentatie_Uitwerkingen_WK1.pdf), [Oefenopgaven\_week\_1.pdf](Opgaven/Oefenopgaven_WK1.pdf), [Oefenopgaven\_week\_1\_uitwerkingen.pdf](Opgaven/Oefenopgaven_WK1_uitwerkingen.pdf), [Positieve en negatieve frequentie phasors demo uit de les](https://dspfirst.gatech.edu/chapters/03spect/demos/phasors/index.html), [Aliasing demo uit de les: con2dis](http://dspfirst.gatech.edu/matlab/), [Extra uitleg over aliasing](https://harrybroeders.bitbucket.io/DIS10/aliasing_demo/nyquist_demo.html), [fftplot.m](https://harrybroeders.bitbucket.io/DIS10/aliasing_demo/fftplot.m), |
 | [DIS10\_WK2.pdf](Presentaties/DIS10_WK2.pdf) | [Presentatie\_Uitwerkingen\_WK2.pdf](Presentaties/Presentatie_Uitwerkingen_WK2.pdf)|
 | [DIS10\_WK3.pdf](Presentaties/DIS10_WK3.pdf) | [Presentatie Uitwerkingen WK3.pdf](Presentaties/Presentatie_Uitwerkingen_WK3.pdf) |
-| [DIS10\_WK5.pdf](Presentaties/DIS10_WK5.pdf) ![](updated.gif) |[Presentatie\_Uitwerkingen\_WK5.pdf](Presentaties/Presentatie_Uitwerkingen_WK5.pdf) ![](updated.gif), [Oefenopgaven\_week\_5.pdf](Opgaven/Oefenopgaven_WK5.pdf), [Oefenopgaven_WK5_antwoorden.pdf](Opgaven/Oefenopgaven_WK5_antwoorden.pdf), [Oefenopgaven_WK5_uitwerkingen.pdf](Opgaven/Oefenopgaven_WK5_uitwerkingen.pdf), [WK5_H4_uitwerkingen.pdf](Opgaven/WK5_H4_uitwerkingen.pdf) |
+| [DIS10\_WK5.pdf](Presentaties/DIS10_WK5.pdf) |[Presentatie\_Uitwerkingen\_WK5.pdf](Presentaties/Presentatie_Uitwerkingen_WK5.pdf), [Oefenopgaven\_week\_5.pdf](Opgaven/Oefenopgaven_WK5.pdf), [Oefenopgaven_WK5_antwoorden.pdf](Opgaven/Oefenopgaven_WK5_antwoorden.pdf), [Oefenopgaven_WK5_uitwerkingen.pdf](Opgaven/Oefenopgaven_WK5_uitwerkingen.pdf), [WK5_H4_uitwerkingen.pdf](Opgaven/WK5_H4_uitwerkingen.pdf) |
 | [DIS10\_WK6.pdf](Presentaties/DIS10_WK6.pdf) |[Oefenopgaven\_week\_6.pdf](Opgaven/Oefenopgaven_WK6.pdf), [Oefenopgaven_WK6_antwoorden.pdf](Opgaven/Oefenopgaven_WK6_antwoorden.pdf), [Filter\_types\_WK6.ppxs](Presentaties/Filter_types_WK6.ppsx), [Oefenopgaven_WK6_uitwerkingen.pdf](Opgaven/Oefenopgaven_WK6_uitwerkingen.pdf), [WK6_H4_uitwerkingen.pdf](Opgaven/WK6_H4_uitwerkingen.pdf)|
 | rest | * ... volgt nog ... * |
 
@@ -30,11 +30,11 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 - [Huiswerk\_WK1.pdf](Huiswerk/Huiswerk_WK1.pdf)
 - [Huiswerk\_WK2.pdf](Huiswerk/Huiswerk_WK2.pdf)
 - [Huiswerk\_WK3.pdf](Huiswerk/Huiswerk_WK3.pdf)
-- [Huiswerk\_WK5.pdf](Huiswerk/Huiswerk_WK5.pdf) ![](updated.gif)
-- [Huiswerk\_WK6.pdf](Huiswerk/Huiswerk_WK6.pdf)
+- [Huiswerk\_WK5.pdf](Huiswerk/Huiswerk_WK5.pdf) 
+- [Huiswerk\_WK6.pdf](Huiswerk/Huiswerk_WK6.pdf) ![](updated.gif)
 
 ## Formuleblad
-- [DIS10_Formuleblad.pdf](DIS10_Formuleblad.pdf) ![](updated.gif)
+- [DIS10_Formuleblad.pdf](DIS10_Formuleblad.pdf)
 
 ## Toetsen
 
@@ -67,8 +67,8 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 - [Antwoorden boek Digitale signaalbewerking in het Zweeds.](http://www.cse.chalmers.se/~svenk/dig_sign/exempel/lf_facit.pdf)
 - Eenvoudige uitleg van de formule van Euler: [e tot de pi i voor dummies](https://www.youtube.com/watch?v=-dhHrg-KbJ0).
 - [Matlab Primer](https://nl.mathworks.com/help/pdf_doc/matlab/learn_matlab.pdf)
-- Een eenvoudig Matlabscript om het effect van polen en nulpunten in het Z-vlak op de frequentieresponsie te bekijken: [zpgui.m](https://bitbucket.org/HR_ELEKTRO/dis10/raw/master/Oefenopgaven_en_Huiswerk/progs/zpgui.m) en [plot_z_surface.m](https://bitbucket.org/HR_ELEKTRO/dis10/raw/master/Oefenopgaven_en_Huiswerk/progs/plot_z_surface.m). ![](new.gif)
-- Een uitgebreid programma om digitale filters te ontwerpen: [http://www.micromodeler.com/dsp/](http://www.micromodeler.com/dsp/). ![](new.gif)
+- Een eenvoudig Matlabscript om het effect van polen en nulpunten in het Z-vlak op de frequentieresponsie te bekijken: [zpgui.m](https://bitbucket.org/HR_ELEKTRO/dis10/raw/master/Oefenopgaven_en_Huiswerk/progs/zpgui.m) en [plot_z_surface.m](https://bitbucket.org/HR_ELEKTRO/dis10/raw/master/Oefenopgaven_en_Huiswerk/progs/plot_z_surface.m).
+- Een uitgebreid programma om digitale filters te ontwerpen: [http://www.micromodeler.com/dsp/](http://www.micromodeler.com/dsp/).
 - *... volgt nog ...*
 
 # Herkansing DIS10
