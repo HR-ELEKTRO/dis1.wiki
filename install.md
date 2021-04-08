@@ -1,18 +1,19 @@
-# Software benodigd voor de Hardware opdrachten van DIS10 kwartaal 4 2019-2020
+# Software benodigd voor de Hardware opdrachten van DIS10 kwartaal 4 2020-2021
 
-De hardware opdrachten kunnen dit jaar helaas niet in het lab worden uitgevoerd en moeten noodgedwongen thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een aantal programma's: Matlab, Qt Creator, Soundcard Oscilloscope en VB-CABLE Virtual Audio Device. Een installatiehandleiding vind je hier. **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
+Je kunt er dit jaar voor kiezen om de eerste drie hardware-opdrachten in het lab m.b.v. een microcontroller of thuis op een pc uit te voeren. 
+Als je deze opdrachten thuis wilt uitvoeren, dan maak je gebruik van een aantal programma's: Matlab, Qt Creator, Soundcard Oscilloscope en VB-CABLE Virtual Audio Device. Een installatiehandleiding vind je hier. **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
 
 ## Matlab
 
-We gaan ervan uit dat je Matlab al op je pc hebt geïnstalleerd. Als dit niet het geval is kun je een installatiehandleiding vinden in het Team EAS-ELE_DIS10_2019-2020 onder bestanden/Matlab_instructies. Let erop dat je de DSP System Toolbox en Fixed-Point Designer van Matlab hebt geïnstalleerd of toevoegt bij de installatie.
+We gaan ervan uit dat je Matlab al op je pc hebt geïnstalleerd. Als dit niet het geval is kun je een installatiehandleiding vinden in het Team EAS-ELE_DIS10_2020-2021 onder Bestanden/Lesmateriaal/Matlab_instructies. Let erop dat je de DSP System Toolbox en Fixed-Point Designer van Matlab hebt geïnstalleerd of toevoegt bij de installatie.
 
 ## Qt Creator
 
-We gebruiken Qt Creator om audio DSP software in C op de pc te ontwikkelen. We gebruiken de open source variant. De online installer kun je downloaden van: https://www.qt.io/download-open-source. Gebruik de knop die helemaal onderaan die pagina te vinden is. Die knop ziet er zo uit:
+We gebruiken Qt Creator om audio DSP software in C op de pc te ontwikkelen. We gebruiken de open source variant. De online installer kun je downloaden van: [https://www.qt.io/download-open-source](https://www.qt.io/download-open-source). Gebruik de knop die helemaal onderaan die pagina te vinden is. Die knop ziet er zo uit:
 
 ![](Qt01.png)
 
-Klik vervolgens op Download en sla het bestand qt-unified-windows-x86-3.2.2-online.exe op. Run dit bestand om de installatie te starten. Je bent verplicht om een account aan te maken:
+Klik vervolgens op Download en sla het bestand qt-unified-windows-x86-4.0.1-1-online.exe op. Run dit bestand om de installatie te starten. Je bent verplicht om een account aan te maken:
 
 ![](Qt02.png)
 
@@ -24,17 +25,11 @@ Geef aan dat je de Open Source variant wil gebruiken en klik op Next. Klik vervo
 
 Geef aan of je gebruiksstatistieken wilt versturen naar Qt. Klik op Next. Klik vervolgens nogmaals op Next.
 
-Selecteer de juiste versie van Qt en de juiste Compiler:
+Selecteer de Default Qt 6 desktop installation:
 
 ![](Qt04.png)
 
- De Developer and Designer Tools staan al correct geselecteerd:
-
-![](Qt05.png)
-
 Klik op Next. Accepteer de licentie en klik op Next. Klik vervolgens nogmaals op Next. Klik tot slot op Install.
-
-![](Qt06.png)
 
 ## Soundcard Oscilloscope
 
