@@ -64,6 +64,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 
 ## Extra studiemateriaal
 
+- [Foutjes die gevonden zijn in het boek *Inleiding Digitale Signaalbewerking*](Foutjes_in_boek.md). ![](new.gif)
 - [Antwoorden boek Digitale signaalbewerking in het Zweeds.](http://www.cse.chalmers.se/~svenk/dig_sign/exempel/lf_facit.pdf)
 - Eenvoudige uitleg van de formule van Euler: [e tot de pi i voor dummies](https://www.youtube.com/watch?v=-dhHrg-KbJ0).
 - [Matlab Primer](https://nl.mathworks.com/help/pdf_doc/matlab/learn_matlab.pdf)
