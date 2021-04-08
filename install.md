@@ -25,11 +25,17 @@ Geef aan dat je de Open Source variant wil gebruiken en klik op Next. Klik vervo
 
 Geef aan of je gebruiksstatistieken wilt versturen naar Qt. Klik op Next. Klik vervolgens nogmaals op Next.
 
-Selecteer de Default Qt 6 desktop installation:
+Selecteer de Custom installation:
 
 ![](Qt04.png)
 
-Klik op Next. Accepteer de licentie en klik op Next. Klik vervolgens nogmaals op Next. Klik tot slot op Install.
+Klik op Next. Selecteer onder **Qt 5.15.2** alleen **MinGW 8.1.0 64-bit** (je kunt Qt 6 niet gebruiken omdat die *geen* support voor audio heeft, zie eventueel [hier](https://stackoverflow.com/questions/65213872/qt6-and-multimedia-module)):
+
+![](Qt05.png)
+
+Onder Developer and Designer Tools zijn al een aantal tools al geselecteerd. Verander daar niets aan. Klik op Next. 
+
+Stem in met de license Agreement en klik op Next. Klik nogmaals op Next en tot slot op Install.
 
 ## Soundcard Oscilloscope
 
