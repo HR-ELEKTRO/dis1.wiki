@@ -27,7 +27,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 | [DIS10\_WK6.pdf](Presentaties/DIS10_WK6.pdf) |[Oefenopgaven\_week\_6.pdf](Opgaven/Oefenopgaven_WK6.pdf), [Oefenopgaven_WK6_antwoorden.pdf](Opgaven/Oefenopgaven_WK6_antwoorden.pdf), [Filter\_types\_WK6.ppxs](Presentaties/Filter_types_WK6.ppsx), [Oefenopgaven_WK6_uitwerkingen.pdf](Opgaven/Oefenopgaven_WK6_uitwerkingen.pdf), [WK6_H4_uitwerkingen.pdf](Opgaven/WK6_H4_uitwerkingen.pdf)|
 | rest | * ... volgt nog ... * |
 
-## Huiswerk
+## Huiswerk kwartaal 3
 - [Huiswerk\_WK1.pdf](Huiswerk/Huiswerk_WK1.pdf)
 - [Huiswerk\_WK2.pdf](Huiswerk/Huiswerk_WK2.pdf)
 - [Huiswerk\_WK3.pdf](Huiswerk/Huiswerk_WK3.pdf)
@@ -76,7 +76,7 @@ Als je ervoor kiest om de opdrachten in week 1 t/m 3 van kwartaal 4 thuis uit te
 | 2 | FIR-filters |[DIS10\_Hardware\_opdracht\_2\_thuis.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_thuis.pdf)|[DIS10\_Hardware\_opdracht\_2\_thuis\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_thuis_ebook.pdf)| |
 | 3 | IIR-filters |[DIS10\_Hardware\_opdracht\_3\_thuis.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_thuis.pdf)|[DIS10\_Hardware\_opdracht\_3\_thuis\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_thuis_ebook.pdf)| |
 
-## Hardware opdrachten kwartaal 4 week 6 t/m 
+## Hardware opdrachten kwartaal 4 week 6 t/m 8
 
 *... volgt nog ...*
 
@@ -97,7 +97,6 @@ Als je ervoor kiest om de opdrachten in week 1 t/m 3 van kwartaal 4 thuis uit te
 - [Fixed-point_berekeningen\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Fixed-point_berekeningen_ebook.pdf) om online te bekijken. ![](new.gif)
 - Extra informatie over [het ontwikkelen van een IIR-filter met een fixed-point implementatie](https://bitbucket.org/HR_ELEKTRO/dis10/wiki/IIRfilter.md). ![](new.gif)
 - Een handig programma genaamd SerialPlot om de waarden die via de UART naar de pc gestuurd worden real-time in een grafiek te plotten: [https://hackaday.io/project/5334-serialplot-realtime-plotting-software](https://hackaday.io/project/5334-serialplot-realtime-plotting-software). ![](new.gif)
-
 - *... volgt nog ...*
 
 # Herkansing DIS10
