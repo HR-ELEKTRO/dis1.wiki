@@ -11,7 +11,8 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Dictaat Digitale Regelsystemen
 
-- *... volgt nog ...*
+- [Dictaat\_DIS10.pdf](Dictaat/Dictaat_DIS10.pdf) om dubbelzijdig af te drukken.
+- [Dictaat\_DIS10\_ebook.pdf](Dictaat/Dictaat_DIS10_ebook.pdf) om online te bekijken.
 
 ## Presentaties en oefenmateriaal
 
@@ -31,7 +32,7 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 - [Huiswerk\_WK2.pdf](Huiswerk/Huiswerk_WK2.pdf)
 - [Huiswerk\_WK3.pdf](Huiswerk/Huiswerk_WK3.pdf)
 - [Huiswerk\_WK5.pdf](Huiswerk/Huiswerk_WK5.pdf) 
-- [Huiswerk\_WK6.pdf](Huiswerk/Huiswerk_WK6.pdf) ![](updated.gif)
+- [Huiswerk\_WK6.pdf](Huiswerk/Huiswerk_WK6.pdf)
 
 ## Formuleblad
 - [DIS10_Formuleblad.pdf](DIS10_Formuleblad.pdf)
@@ -45,7 +46,6 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 - [DIS10\_toets\_T3\_2019-2020.pdf](Toetsen/DIS10_toets_T3_2019-2020.pdf)
 - [DIS10\_toets\_T3\_2019-2020\_uitwerkingen.pdf](Toetsen/DIS10_toets_T3_2019-2020_uitwerkingen.pdf) met bijbehorende Excel file: [DIS10_toets_T3_2019_2020.xlsx](Toetsen/DIS10_toets_T3_2019_2020.xlsx)
 
-
 ## Matlab opdrachten
 
 | # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
@@ -53,7 +53,30 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 | 1 (week 3.4)  | Systeemresponsies en signaaltransformaties |[DIS10\_Matlab\_opdracht\_1.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1.pdf)|[DIS10\_Matlab\_opdracht\_1\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_1_ebook.pdf)|[wannabe\_in\_la.wav](Opdrachten/Matlab_Opdrachten/wannabe_in_la.wav)|
 | 2 (week 3.7)  | Notch-filterontwerp en realisatie | [DIS10\_Matlab\_opdracht\_2.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2.pdf)|[DIS10\_Matlab\_opdracht\_2\_ebook.pdf](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2_ebook.pdf)|[inputsound.mat](Opdrachten/Matlab_Opdrachten/inputsound.mat),  [dsp_assign.p](Opdrachten/Matlab_Opdrachten/dsp_assign.p), [calcparam.p](Opdrachten/Matlab_Opdrachten/calcparam.p), [addfade.p](Opdrachten/Matlab_Opdrachten/addfade.p)|
 
-## Hardware opdrachten
+## Hardware opdrachten kwartaal 4 week 1 t/m 3 ![](new.gif)
+
+De hardware opdrachten in week 1 t/m 3 van kwartaal 4 kunnen dit jaar naar keuze in het lab of thuis op een pc uitgevoerd worden.
+
+### Hardware opdrachten kwartaal 4 week 1 t/m 3 @Lab ![](new.gif)
+
+| # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
+|---|-------|------------------|--------------------|--------------------|
+| 0 | Introductie |[DIS10\_Hardware\_opdracht\_0\_school.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_0_school.pdf)|[DIS10\_Hardware\_opdracht\_0\_school\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_0_school_ebook.pdf)||
+| 1 | Input, output en echo |[DIS10\_Hardware\_opdracht\_1\_school.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1_school.pdf)|[DIS10\_Hardware\_opdracht\_1\_school\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1_school_ebook.pdf)|[audio_in_2_out.zip](Opdrachten/Hardware_Opdrachten/line_in_2_line_out.zip)|
+| 2 | FIR-filters |[DIS10\_Hardware\_opdracht\_2\_school.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_school.pdf)|[DIS10\_Hardware\_opdracht\_2\_school\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_school_ebook.pdf)| |
+| 3 | IIR-filters |[DIS10\_Hardware\_opdracht\_3\_school.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_school.pdf)|[DIS10\_Hardware\_opdracht\_3\_school\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_school_ebook.pdf)| |
+
+### Hardware opdrachten kwartaal 4 week 1 t/m 3 @Home ![](new.gif)
+Als je ervoor kiest om de opdrachten in week 1 t/m 3 van kwartaal 4 thuis uit te voeren maak je gebruik van een aantal programma's: Matlab, Qt Creator, Soundcard Oscilloscope en VB-CABLE Virtual Audio Device. Een installatiehandleiding vind je [hier](install.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
+
+| # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
+|---|-------|------------------|--------------------|--------------------|
+| 0 | Introductie |[DIS10\_Hardware\_opdracht\_0\_thuis.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_0_thuis.pdf)|[DIS10\_Hardware\_opdracht\_0\_thuis\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_0_thuis_ebook.pdf)||
+| 1 | Input, output en echo |[DIS10\_Hardware\_opdracht\_1\_thuis.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1_thuis.pdf)|[DIS10\_Hardware\_opdracht\_1\_thuis\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1_thuis_ebook.pdf)|[audio_in_2_out.zip](Opdrachten/Hardware_Opdrachten/audio_in_2_out.zip)|
+| 2 | FIR-filters |[DIS10\_Hardware\_opdracht\_2\_thuis.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_thuis.pdf)|[DIS10\_Hardware\_opdracht\_2\_thuis\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_thuis_ebook.pdf)| |
+| 3 | IIR-filters |[DIS10\_Hardware\_opdracht\_3\_thuis.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_thuis.pdf)|[DIS10\_Hardware\_opdracht\_3\_thuis\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_thuis_ebook.pdf)| |
+
+## Hardware opdrachten kwartaal 4 week 6 t/m 
 
 *... volgt nog ...*
 
@@ -64,12 +87,17 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 
 ## Extra studiemateriaal
 
-- [Foutjes die gevonden zijn in het boek *Inleiding Digitale Signaalbewerking*](Foutjes_in_boek.md). ![](new.gif)
+- [Foutjes die gevonden zijn in het boek *Inleiding Digitale Signaalbewerking*](Foutjes_in_boek.md).
 - [Antwoorden boek Digitale signaalbewerking in het Zweeds.](http://www.cse.chalmers.se/~svenk/dig_sign/exempel/lf_facit.pdf)
 - Eenvoudige uitleg van de formule van Euler: [e tot de pi i voor dummies](https://www.youtube.com/watch?v=-dhHrg-KbJ0).
 - [Matlab Primer](https://nl.mathworks.com/help/pdf_doc/matlab/learn_matlab.pdf)
 - Een eenvoudig Matlabscript om het effect van polen en nulpunten in het Z-vlak op de frequentieresponsie te bekijken: [zpgui.m](https://bitbucket.org/HR_ELEKTRO/dis10/raw/master/Oefenopgaven_en_Huiswerk/progs/zpgui.m) en [plot_z_surface.m](https://bitbucket.org/HR_ELEKTRO/dis10/raw/master/Oefenopgaven_en_Huiswerk/progs/plot_z_surface.m).
 - Een uitgebreid programma om digitale filters te ontwerpen: [http://www.micromodeler.com/dsp/](http://www.micromodeler.com/dsp/).
+- [Fixed-point_berekeningen.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Fixed-point_berekeningen.pdf) om dubbelzijdig af te drukken.  ![](new.gif)
+- [Fixed-point_berekeningen\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Fixed-point_berekeningen_ebook.pdf) om online te bekijken. ![](new.gif)
+- Extra informatie over [het ontwikkelen van een IIR-filter met een fixed-point implementatie](https://bitbucket.org/HR_ELEKTRO/dis10/wiki/IIRfilter.md). ![](new.gif)
+- Een handig programma genaamd SerialPlot om de waarden die via de UART naar de pc gestuurd worden real-time in een grafiek te plotten: [https://hackaday.io/project/5334-serialplot-realtime-plotting-software](https://hackaday.io/project/5334-serialplot-realtime-plotting-software). ![](new.gif)
+
 - *... volgt nog ...*
 
 # Herkansing DIS10

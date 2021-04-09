@@ -4,9 +4,6 @@
 
 ## Dictaat Digitale Regelsystemen
 
-- [Dictaat\_DIS10.pdf](Dictaat/Dictaat_DIS10.pdf) om dubbelzijdig af te drukken.
-- [Dictaat\_DIS10\_ebook.pdf](Dictaat/Dictaat_DIS10_ebook.pdf) om online te bekijken.
-
 ## Presentaties en oefenmateriaal
 
 De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinden:
@@ -19,23 +16,17 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 | [DIS10\_WK4\_5.pdf](Presentaties/DIS10_WK4_5.pdf) | |
 
 ## Formuleblad
-- [DIS10\_Formuleblad.pdf](DIS10_Formuleblad.pdf)
 
 ## Toetsen
 
 ## Matlab opdrachten
 
-
 ## Hardware opdrachten
-
-De hardware opdrachten kunnen dit jaar helaas niet in het lab worden uitgevoerd en moeten noodgedwongen thuis op een pc uitgevoerd worden. We maken daarbij gebruik van een aantal programma's: Matlab, Qt Creator, Soundcard Oscilloscope en VB-CABLE Virtual Audio Device. Een installatiehandleiding vind je [hier](install.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
 
 | # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
 |---|-------|------------------|--------------------|--------------------|
-| 0 | Introductie |[DIS10\_Hardware\_opdracht\_0.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_0.pdf)|[DIS10\_Hardware\_opdracht\_0\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_0_ebook.pdf)||
-| 1 | Input, output en echo |[DIS10\_Hardware\_opdracht\_1.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1.pdf)|[DIS10\_Hardware\_opdracht\_1\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_1_ebook.pdf)|[audio_in_2_out.zip](Opdrachten/Hardware_Opdrachten/audio_in_2_out.zip)|
-| 2 | FIR-filters |[DIS10\_Hardware\_opdracht\_2.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2.pdf)|[DIS10\_Hardware\_opdracht\_2\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_ebook.pdf)|[DIS10_Klas_A_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_Filterspecs.pdf) en [DIS10_Klas_B_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_Filterspecs.pdf) |
-| 3 | IIR-filters |[DIS10\_Hardware\_opdracht\_3.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3.pdf)|[DIS10\_Hardware\_opdracht\_3\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_ebook.pdf)| [DIS10_Klas_A_IIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_IIR_Filterspecs.pdf) en [DIS10_Klas_B_IIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_IIR_Filterspecs.pdf) |
+|    |         |                       |                          | [DIS10_Klas_A_FIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_FIR_Filterspecs.pdf) en [DIS10_Klas_B_FIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_FIR_Filterspecs.pdf) |
+|    |         |                       |                          | [DIS10_Klas_A_IIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_IIR_Filterspecs.pdf) en [DIS10_Klas_B_IIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_IIR_Filterspecs.pdf) |
 | 4 | Temperatuur-regelaar |[DIS10\_Hardware\_opdracht\_4.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4.pdf)|[DIS10\_Hardware\_opdracht\_4\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_ebook.pdf)|[TempWeerstand.zip](Opdrachten/Hardware_Opdrachten/TempWeerstand.zip)|
 | 5a | Temperatuur-regelaar-2 |[DIS10\_Hardware\_opdracht\_5\_thuis.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_thuis.pdf)|[DIS10\_Hardware\_opdracht\_5\_thuis\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_thuis_ebook.pdf)|[TempWeerstand.zip](Opdrachten/Hardware_Opdrachten/TempWeerstand.zip), [DIS10_Klas_A_PID_specs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_PID_specs.pdf) en [DIS10_Klas_B_PID_specs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_PID_specs.pdf)|
 | 5b | Pingpong-regelaar |*... vervallen vanwege gebrek aan belangstelling...*|||
@@ -47,12 +38,6 @@ De hardware opdrachten kunnen dit jaar helaas niet in het lab worden uitgevoerd 
 
 ## Extra studiemateriaal
 
-- [Antwoorden boek Digitale signaalbewerking in het Zweeds.](http://www.cse.chalmers.se/~svenk/dig_sign/exempel/lf_facit.pdf)
-- Eenvoudige uitleg van de formule van Euler: [e tot de pi i voor dummies](https://www.youtube.com/watch?v=-dhHrg-KbJ0).
-- [Fixed-point_berekeningen.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Fixed-point_berekeningen.pdf) om dubbelzijdig af te drukken.
-- [Fixed-point_berekeningen\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Fixed-point_berekeningen_ebook.pdf) om online te bekijken.
-- Extra informatie over [het ontwikkelen van een IIR-filter met een fixed-point implementatie](https://bitbucket.org/HR_ELEKTRO/dis10/wiki/IIRfilter.md).
-- Een handig programma genaamd SerialPlot om de waarden die via de UART naar de pc gestuurd worden real-time in een grafiek te plotten: [https://hackaday.io/project/5334-serialplot-realtime-plotting-software](https://hackaday.io/project/5334-serialplot-realtime-plotting-software).
 - Extra tips en tricks voor het ontwikkelen van een PID-regelaar: [PID_tips_tricks.pdf](Opdrachten/Hardware_Opdrachten/PID_tips_tricks.pdf).
 
 # Herkansing DIS10
