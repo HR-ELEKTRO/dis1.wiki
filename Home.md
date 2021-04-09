@@ -11,8 +11,8 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Dictaat Digitale Regelsystemen
 
-- [Dictaat\_DIS10.pdf](Dictaat/Dictaat_DIS10.pdf) om dubbelzijdig af te drukken.
-- [Dictaat\_DIS10\_ebook.pdf](Dictaat/Dictaat_DIS10_ebook.pdf) om online te bekijken.
+- [Dictaat\_DIS10.pdf](Dictaat/Dictaat_DIS10.pdf) om dubbelzijdig af te drukken. ![](new.gif)
+- [Dictaat\_DIS10\_ebook.pdf](Dictaat/Dictaat_DIS10_ebook.pdf) om online te bekijken. ![](new.gif)
 
 ## Presentaties en oefenmateriaal
 
