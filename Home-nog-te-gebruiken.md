@@ -10,10 +10,6 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 
 |PDF|Overig|
 |---|---|
-| [DIS10_WK4_1.pdf](Presentaties/DIS10_WK4_1.pdf) |  |
-| [DIS10\_WK4\_2.pdf](Presentaties/DIS10_WK4_2.pdf) | |
-| [DIS10\_WK4\_4.pdf](Presentaties/DIS10_WK4_4.pdf) | |
-| [DIS10\_WK4\_5.pdf](Presentaties/DIS10_WK4_5.pdf) | |
 
 ## Formuleblad
 
