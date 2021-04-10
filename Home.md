@@ -16,7 +16,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Presentaties en oefenmateriaal
 
-De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinden:
+De in kwartaal 3 en 4 gegeven presentaties kun je hier vinden:
 
 |PDF|Overig|
 |---|---|
@@ -25,7 +25,10 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 | [DIS10\_WK3.pdf](Presentaties/DIS10_WK3.pdf) | [Presentatie Uitwerkingen WK3.pdf](Presentaties/Presentatie_Uitwerkingen_WK3.pdf), [WK3_H3_uitwerkingen.pdf](Opgaven/WK3_H3_uitwerkingen.pdf)|
 | [DIS10\_WK5.pdf](Presentaties/DIS10_WK5.pdf) |[Presentatie\_Uitwerkingen\_WK5.pdf](Presentaties/Presentatie_Uitwerkingen_WK5.pdf), [Oefenopgaven\_week\_5.pdf](Opgaven/Oefenopgaven_WK5.pdf), [Oefenopgaven_WK5_antwoorden.pdf](Opgaven/Oefenopgaven_WK5_antwoorden.pdf), [Oefenopgaven_WK5_uitwerkingen.pdf](Opgaven/Oefenopgaven_WK5_uitwerkingen.pdf), [WK5_H4_uitwerkingen.pdf](Opgaven/WK5_H4_uitwerkingen.pdf) |
 | [DIS10\_WK6.pdf](Presentaties/DIS10_WK6.pdf) |[Oefenopgaven\_week\_6.pdf](Opgaven/Oefenopgaven_WK6.pdf), [Oefenopgaven_WK6_antwoorden.pdf](Opgaven/Oefenopgaven_WK6_antwoorden.pdf), [Filter\_types\_WK6.ppxs](Presentaties/Filter_types_WK6.ppsx), [Oefenopgaven_WK6_uitwerkingen.pdf](Opgaven/Oefenopgaven_WK6_uitwerkingen.pdf), [WK6_H4_uitwerkingen.pdf](Opgaven/WK6_H4_uitwerkingen.pdf)|
-| rest | * ... volgt nog ... * |
+| [DIS10_WK4_1_school.pdf](Presentaties/DIS10_WK4_1_school.pdf) of [DIS10_WK4_1_thuis.pdf](Presentaties/DIS10_WK4_1_thuis.pdf) ![](new.gif)| |
+| [DIS10\_WK4\_2.pdf](Presentaties/DIS10_WK4_2.pdf) ![](new.gif)| |
+| [DIS10\_WK4\_4.pdf](Presentaties/DIS10_WK4_4.pdf) ![](new.gif)| |
+| [DIS10\_WK4\_5.pdf](Presentaties/DIS10_WK4_5.pdf) ![](new.gif)| |
 
 ## Huiswerk kwartaal 3
 - [Huiswerk\_WK1.pdf](Huiswerk/Huiswerk_WK1.pdf)
