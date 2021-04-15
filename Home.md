@@ -48,6 +48,8 @@ De in kwartaal 3 en 4 gegeven presentaties kun je hier vinden:
 - [DIS10\_toets\_T3\_2018-2019\_uitwerkingen.pdf](Toetsen/DIS10_toets_T3_2018-2019_uitwerkingen.pdf)
 - [DIS10\_toets\_T3\_2019-2020.pdf](Toetsen/DIS10_toets_T3_2019-2020.pdf)
 - [DIS10\_toets\_T3\_2019-2020\_uitwerkingen.pdf](Toetsen/DIS10_toets_T3_2019-2020_uitwerkingen.pdf) met bijbehorende Excel file: [DIS10_toets_T3_2019_2020.xlsx](Toetsen/DIS10_toets_T3_2019_2020.xlsx)
+- [DIS10\_toets\_T3\_2020-2021.pdf](Toetsen/DIS10_toets_T3_2020-2021.pdf)
+- [DIS10\_toets\_T3\_2020-2021\_uitwerkingen.pdf](Toetsen/DIS10_toets_T3_2020-2021_uitwerkingen.pdf)
 
 ## Matlab opdrachten
 
