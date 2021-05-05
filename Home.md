@@ -90,6 +90,7 @@ Deze opdracht wordt door iedereen thuis uitgevoerd, hierbij maak je gebruik van 
 
 ## Hardware opdracht kwartaal 4 week 7 en 8 @Lab ![](new.gif)
 Deze opdracht wordt door iedereen in het lab uitgevoerd.
+
 | # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
 |---|-------|------------------|--------------------|--------------------|
 | 5 | Pingpong-regelaar |[DIS10\_Hardware\_opdracht\_5\_school.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_school.pdf)|[DIS10\_Hardware\_opdracht\_5\_school\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_school_ebook.pdf)|[pingpong.zip](Opdrachten/Hardware_Opdrachten/pingpong.zip), [DIS10_Klas_A_PID_specs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_PID_specs.pdf) en [DIS10_Klas_B_PID_specs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_PID_specs.pdf)|
