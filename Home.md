@@ -86,7 +86,7 @@ Deze opdracht wordt door iedereen thuis uitgevoerd, hierbij maak je gebruik van 
 
 | # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
 |---|-------|------------------|--------------------|--------------------|
-| 4 | Temperatuur-regelaar |[DIS10\_Hardware\_opdracht\_4.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4.pdf)|[DIS10\_Hardware\_opdracht\_4\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_ebook.pdf)|[TempWeerstand.zip](Opdrachten/Hardware_Opdrachten/TempWeerstand.zip)|
+| 4 | Temperatuur-regelaar |[DIS10\_Hardware\_opdracht\_4\_thuis.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_thuis.pdf)|[DIS10\_Hardware\_opdracht\_4\_thuis\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_thuis_ebook.pdf)|[TempWeerstand.zip](Opdrachten/Hardware_Opdrachten/TempWeerstand.zip)|
 
 ## Hardware opdracht kwartaal 4 week 7 en 8 @Lab ![](new.gif)
 Deze opdracht wordt door iedereen in het lab uitgevoerd.
