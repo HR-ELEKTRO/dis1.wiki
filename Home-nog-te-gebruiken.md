@@ -21,20 +21,12 @@ De in kwartaal 3 en 4 in de theorielessen gegeven presentaties kun je hier vinde
 
 | # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
 |---|-------|------------------|--------------------|--------------------|
-|    |         |                       |                          | [DIS10_Klas_A_FIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_FIR_Filterspecs.pdf) en [DIS10_Klas_B_FIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_FIR_Filterspecs.pdf) |
-|    |         |                       |                          | [DIS10_Klas_A_IIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_IIR_Filterspecs.pdf) en [DIS10_Klas_B_IIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_IIR_Filterspecs.pdf) |
-| 4 | Temperatuur-regelaar |[DIS10\_Hardware\_opdracht\_4.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4.pdf)|[DIS10\_Hardware\_opdracht\_4\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_ebook.pdf)|[TempWeerstand.zip](Opdrachten/Hardware_Opdrachten/TempWeerstand.zip)|
 | 5a | Temperatuur-regelaar-2 |[DIS10\_Hardware\_opdracht\_5\_thuis.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_thuis.pdf)|[DIS10\_Hardware\_opdracht\_5\_thuis\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_thuis_ebook.pdf)|[TempWeerstand.zip](Opdrachten/Hardware_Opdrachten/TempWeerstand.zip), [DIS10_Klas_A_PID_specs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_PID_specs.pdf) en [DIS10_Klas_B_PID_specs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_PID_specs.pdf)|
 | 5b | Pingpong-regelaar |*... vervallen vanwege gebrek aan belangstelling...*|||
 
 ## Verslag eisen
 
-- [DIS10\_Verslag\_2\_Eisen.pdf](Verslag/DIS10_Verslag_2_Eisen.pdf) om dubbelzijdig af te drukken.
-- [DIS10\_Verslag\_2\_Eisen\_ebook.pdf](Verslag/DIS10_Verslag_2_Eisen_ebook.pdf) om online te bekijken.
-
 ## Extra studiemateriaal
-
-- Extra tips en tricks voor het ontwikkelen van een PID-regelaar: [PID_tips_tricks.pdf](Opdrachten/Hardware_Opdrachten/PID_tips_tricks.pdf).
 
 # Herkansing DIS10
 
