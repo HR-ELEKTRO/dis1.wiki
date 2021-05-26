@@ -28,7 +28,7 @@ De in kwartaal 3 en 4 gegeven presentaties kun je hier vinden:
 | [DIS10_WK4_1_school.pdf](Presentaties/DIS10_WK4_1_school.pdf) of [DIS10_WK4_1_thuis.pdf](Presentaties/DIS10_WK4_1_thuis.pdf) | |
 | [DIS10\_WK4\_2.pdf](Presentaties/DIS10_WK4_2.pdf) | |
 | [DIS10\_WK4\_4.pdf](Presentaties/DIS10_WK4_4.pdf) | |
-| [DIS10\_WK4\_5.pdf](Presentaties/DIS10_WK4_5.pdf) | |
+| [DIS10\_WK4\_5.pdf](Presentaties/DIS10_WK4_5.pdf) | [DIS10_WK4_5_handout1.pdf](Presentaties/DIS10_WK4_5_handout1.pdf), [DIS10_WK4_5_handout2.pdf](Presentaties/DIS10_WK4_5_handout2.pdf), [DIS10_WK4_5_handout3.pdf](Presentaties/DIS10_WK4_5_handout3.pdf) |
 
 ## Huiswerk kwartaal 3
 - [Huiswerk\_WK1.pdf](Huiswerk/Huiswerk_WK1.pdf)
