@@ -81,14 +81,14 @@ Als je ervoor kiest om de opdrachten in week 1 t/m 3 van kwartaal 4 thuis uit te
 | 2 | FIR-filters |[DIS10\_Hardware\_opdracht\_2\_thuis.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_thuis.pdf)|[DIS10\_Hardware\_opdracht\_2\_thuis\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_thuis_ebook.pdf)|  [DIS10_Klas_A_FIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_FIR_Filterspecs.pdf) en [DIS10_Klas_B_FIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_FIR_Filterspecs.pdf) |
 | 3 | IIR-filters |[DIS10\_Hardware\_opdracht\_3\_thuis.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_thuis.pdf)|[DIS10\_Hardware\_opdracht\_3\_thuis\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_thuis_ebook.pdf)| [DIS10_Klas_A_IIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_IIR_Filterspecs.pdf) en [DIS10_Klas_B_IIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_IIR_Filterspecs.pdf) |
 
-## Hardware opdracht kwartaal 4 week 6 @Home ![](new.gif)
+## Hardware opdracht kwartaal 4 week 6 @Home
 Deze opdracht wordt door iedereen thuis uitgevoerd, hierbij maak je gebruik van het programma Qt Creator. Een installatiehandleiding vind je [hier](install.md). **Zorg dat je Qt Creator vóór deze les geïnstalleerd hebt.**
 
 | # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
 |---|-------|------------------|--------------------|--------------------|
 | 4 | Temperatuur-regelaar |[DIS10\_Hardware\_opdracht\_4\_thuis.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_thuis.pdf)|[DIS10\_Hardware\_opdracht\_4\_thuis\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_thuis_ebook.pdf)|[TempWeerstand.zip](Opdrachten/Hardware_Opdrachten/TempWeerstand.zip)|
 
-## Hardware opdracht kwartaal 4 week 7 en 8 @Lab ![](new.gif)
+## Hardware opdracht kwartaal 4 week 7 en 8 @Lab
 Deze opdracht wordt door iedereen in het lab uitgevoerd.
 
 | # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
@@ -114,16 +114,23 @@ Deze opdracht wordt door iedereen in het lab uitgevoerd.
 - [Fixed-point_berekeningen\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Fixed-point_berekeningen_ebook.pdf) om online te bekijken. 
 - Extra informatie over [het ontwikkelen van een IIR-filter met een fixed-point implementatie](https://bitbucket.org/HR_ELEKTRO/dis10/wiki/IIRfilter.md). 
 - Een handig programma genaamd SerialPlot om de waarden die via de UART naar de pc gestuurd worden real-time in een grafiek te plotten: [https://hackaday.io/project/5334-serialplot-realtime-plotting-software](https://hackaday.io/project/5334-serialplot-realtime-plotting-software). 
-- Extra tips en tricks voor het ontwikkelen van een PID-regelaar: [PID_tips_tricks.pdf](Opdrachten/Hardware_Opdrachten/PID_tips_tricks.pdf). ![](new.gif)
+- Extra tips en tricks voor het ontwikkelen van een PID-regelaar: [PID_tips_tricks.pdf](Opdrachten/Hardware_Opdrachten/PID_tips_tricks.pdf).
 
 # Herkansing DIS10
 
 Het theoretische deel kan herkanst worden door deel te nemen aan het herkansingstentamen in week HT3. Beide praktische delen kunnen herkanst worden door de betreffende herkansingsopdrachten te maken.
 
-## Herkansingsopdrachten
+## Herkansingsopdrachten ![](new.gif)
 
-*... volgt nog ...*
+| # | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden|
+|---|-------|------------------|--------------------|--------------------|
+| 1 | Notch FIR-filter en echo IIR-filter | [DIS10\_Matlab\_Opdracht\_H1.pdf](Opdrachten/Matlab_Herkansing_Opdrachten/DIS10_Matlab_Opdracht_H1.pdf) | [DIS10\_Matlab\_Opdracht\_H1\_ebook.pdf](Opdrachten/Matlab_Herkansing_Opdrachten/DIS10_Matlab_Opdracht_H1_ebook.pdf) |[dsp_assign.p](Opdrachten/Matlab_Herkansing_Opdrachten/dsp_assign.p) [addfade.p](Opdrachten/Matlab_Herkansing_Opdrachten/addfade.p) [calcparam.p](Opdrachten/Matlab_Herkansing_Opdrachten/calcparam.p) [inputsound.mat](Opdrachten/Matlab_Herkansing_Opdrachten/inputsound.mat)|
+| 2 | filters | [DIS10\_Hardware\_opdracht\_H2.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_H2.pdf) | [DIS10\_Hardware\_opdracht\_H2\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_H2_ebook.pdf) ||
+|  | regelaar | [DIS10\_Hardware\_opdracht\_H3.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_H3.pdf) | [DIS10\_Hardware\_opdracht\_H3\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_H3_ebook.pdf) |[Drukvat.zip](Opdrachten/Hardware_Opdrachten/Drukvat.zip)|
 
-## Verslag herkansing eisen
+## Verslag herkansing eisen ![](new.gif)
 
-*... volgt nog ...*
+- [DIS10\_Verslag\_1\_Herk\_Eisen.pdf](Verslag/DIS10_Verslag_1_Herk_Eisen.pdf) om dubbelzijdig af te drukken.
+- [DIS10\_Verslag\_1\_Herk\_Eisen\_ebook.pdf](Verslag/DIS10_Verslag_1_Herk_Eisen_ebook.pdf) om online te bekijken.
+- [DIS10\_Verslag\_2\_Herk\_Eisen.pdf](Verslag/DIS10_Verslag_2_Herk_Eisen.pdf) om dubbelzijdig af te drukken.
+- [DIS10\_Verslag\_2\_Herk\_Eisen\_ebook.pdf](Verslag/DIS10_Verslag_2_Herk_Eisen_ebook.pdf) om online te bekijken.
