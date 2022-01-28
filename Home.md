@@ -66,6 +66,6 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 *... volgt nog ...*
 
-# Herkansing DIS10
+## Herkansing
 
 *... volgt nog ...*
