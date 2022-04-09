@@ -6,6 +6,8 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 **Let op! Documenten kunnen lopende de cursus nog aangepast worden.**
 
+[TOC]
+
 ## Cursushandleiding
 
 - [Cursushandleiding\_DIS10.pdf](Cursushandleiding/Cursushandleiding_DIS10.pdf) om dubbelzijdig af te drukken.
