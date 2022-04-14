@@ -45,6 +45,8 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 - [DIS10_toets_T3_2019-2020_uitwerkingen.pdf](Toetsen/DIS10_toets_T3_2019-2020_uitwerkingen.pdf) met bijbehorende Excel file: [DIS10_toets_T3_2019_2020.xlsx](Toetsen/DIS10_toets_T3_2019_2020.xlsx)
 - [DIS10_toets_T3_2020-2021.pdf](Toetsen/DIS10_toets_T3_2020-2021.pdf)
 - [DIS10_toets_T3_2020-2021_uitwerkingen.pdf](Toetsen/DIS10_toets_T3_2020-2021_uitwerkingen.pdf)
+- [DIS10_toets_T3_2021-2022.pdf](Toetsen/DIS10_toets_T3_2021-2022.pdf)
+- [DIS10_toets_T3_2021-2022_uitwerkingen.pdf](Toetsen/DIS10_toets_T3_2021-2022_uitwerkingen.pdf)
 
 ### Extra studiemateriaal
 
