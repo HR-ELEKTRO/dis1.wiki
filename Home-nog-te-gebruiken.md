@@ -7,27 +7,12 @@
 | #   | Titel                  | Om af te drukken                                                                                              | Om online te lezen                                                                                                         | Benodigde bestanden                                                                                                                                                                                                                                       |
 | --- | ---------------------- | ------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 5a  | Temperatuur-regelaar-2 | [DIS10\_Hardware\_opdracht\_5\_thuis.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_thuis.pdf) | [DIS10\_Hardware\_opdracht\_5\_thuis\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_thuis_ebook.pdf) | [TempWeerstand.zip](Opdrachten/Hardware_Opdrachten/TempWeerstand.zip), [DIS10_Klas_A_PID_specs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_PID_specs.pdf) en [DIS10_Klas_B_PID_specs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_PID_specs.pdf) |
-|     |                        |                                                                                                               |                                                                                                                            |                                                                                                                                                                                                                                                           |
-
-================= KWARTAAL 4 en HERK nog herstructuren =============
 
 ### Presentaties
 
 | PDF                                                         | Overig |
 | ----------------------------------------------------------- | ------ |
 | [DIS10_WK4_1_thuis.pdf](Presentaties/DIS10_WK4_1_thuis.pdf) |        |
-|                                                             |        |
-|                                                             |        |
-|                                                             |        |
-
-### Hardware opdrachten kwartaal 4 week 1 t/m 3 @Lab
-
-| #   | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden                                                                                                                                                                                        |
-| --- | ----- | ---------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 0   |       |                  |                    |                                                                                                                                                                                                            |
-| 1   |       |                  |                    | [line_in_2_line_out.zip](Opdrachten/Hardware_Opdrachten/line_in_2_line_out.zip)                                                                                                                            |
-| 2   |       |                  |                    | [DIS10_Klas_A_FIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_FIR_Filterspecs.pdf) en [DIS10_Klas_B_FIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_FIR_Filterspecs.pdf) |
-| 3   |       |                  |                    | [DIS10_Klas_A_IIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_IIR_Filterspecs.pdf) en [DIS10_Klas_B_IIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_IIR_Filterspecs.pdf) |
 
 ### Hardware opdrachten kwartaal 4 week 1 t/m 3 @Home
 
@@ -40,19 +25,7 @@ Als je ervoor kiest om de opdrachten in week 1 t/m 3 van kwartaal 4 thuis uit te
 | 2   | FIR-filters           | [DIS10\_Hardware\_opdracht\_2\_thuis.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_thuis.pdf) | [DIS10\_Hardware\_opdracht\_2\_thuis\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_thuis_ebook.pdf) | [DIS10_Klas_A_FIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_FIR_Filterspecs.pdf) en [DIS10_Klas_B_FIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_FIR_Filterspecs.pdf) |
 | 3   | IIR-filters           | [DIS10\_Hardware\_opdracht\_3\_thuis.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_thuis.pdf) | [DIS10\_Hardware\_opdracht\_3\_thuis\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_3_thuis_ebook.pdf) | [DIS10_Klas_A_IIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_IIR_Filterspecs.pdf) en [DIS10_Klas_B_IIR_Filterspecs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_IIR_Filterspecs.pdf) |
 
-## Hardware opdracht kwartaal 4 week 6 @Home
-
-| #   | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden |
-| --- | ----- | ---------------- | ------------------ | ------------------- |
-| 4   |       |                  |                    |                     |
-
-## Hardware opdracht kwartaal 4 week 7 en 8 @Lab
-
-
-
-| #   | Titel | Om af te drukken | Om online te lezen | Benodigde bestanden                                                                                                                                                                |
-| --- | ----- | ---------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 5   |       |                  |                    | [DIS10_Klas_A_PID_specs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_PID_specs.pdf) en [DIS10_Klas_B_PID_specs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_PID_specs.pdf) |
+================= HERK nog herstructuren =============
 
 # Herkansing DIS10
 
