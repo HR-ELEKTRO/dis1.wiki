@@ -1,15 +1,12 @@
-# Software benodigd voor de Hardware opdrachten van DIS10 kwartaal 4 2020-2021
-
-Je kunt er dit jaar voor kiezen om de eerste drie hardware-opdrachten in het lab m.b.v. een microcontroller of thuis op een pc uit te voeren. 
-Als je deze opdrachten thuis wilt uitvoeren, dan maak je gebruik van een aantal programma's: Matlab, Qt Creator, Soundcard Oscilloscope en VB-CABLE Virtual Audio Device. Een installatiehandleiding vind je hier. **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
+# Software benodigd voor de Hardware opdrachten van DIS10 kwartaal 4 2021-2022
 
 ## Matlab
 
-We gaan ervan uit dat je Matlab al op je pc hebt geïnstalleerd. Als dit niet het geval is kun je een installatiehandleiding vinden in het Team EAS-ELE_DIS10_2020-2021 onder Bestanden/Lesmateriaal/Matlab_instructies. Let erop dat je de DSP System Toolbox en Fixed-Point Designer van Matlab hebt geïnstalleerd of toevoegt bij de installatie.
+We gaan ervan uit dat je Matlab al op je pc hebt geïnstalleerd. Als dit niet het geval is kun je een installatiehandleiding vinden in het Team EAS-ELE_DIS10_2021-2022 onder Bestanden/Lesmateriaal/Matlab_instructies. Let erop dat je de DSP System Toolbox en Fixed-Point Designer van Matlab hebt geïnstalleerd of toevoegt bij de installatie.
 
 ## Qt Creator
 
-We gebruiken Qt Creator om audio DSP software in C op de pc te ontwikkelen. We gebruiken de open source variant. De online installer kun je downloaden van: [https://www.qt.io/download-open-source](https://www.qt.io/download-open-source). Gebruik de knop die helemaal onderaan die pagina te vinden is. Die knop ziet er zo uit:
+We gebruiken bij [opdracht 4](https://bitbucket.org/HR_ELEKTRO/dis10/wiki/Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_thuis_ebook.pdf) in (week 6) Qt Creator om een PID regelaar in C op de pc te ontwikkelen. We gebruiken de open source variant. De online installer kun je downloaden van: [https://www.qt.io/download-qt-installer](https://www.qt.io/download-qt-installer). Gebruik de knop die helemaal onderaan die pagina te vinden is. Die knop ziet er zo uit:
 
 ![](Qt01.png)
 
