@@ -28,10 +28,11 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 | 7 Matlab online practicum | Notch-filterontwerp en realisatie          | [Opdr\_2\_ebook](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2_ebook.pdf) of [Opdr\_2\_print](Opdrachten/Matlab_Opdrachten/DIS10_Matlab_Opdracht_2.pdf) | [inputsound.mat](Opdrachten/Matlab_Opdrachten/inputsound.mat), [dsp_assign.p](Opdrachten/Matlab_Opdrachten/dsp_assign.p), [calcparam.p](Opdrachten/Matlab_Opdrachten/calcparam.p), [addfade.p](Opdrachten/Matlab_Opdrachten/addfade.p)                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | 8 Theorie                 |                                            |                                                                                                                                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 
-### Verslag eisen
+### Eisen en nakijkmodel verslag
 
 - [DIS10_Verslag_1_Eisen.pdf](Verslag/DIS10_Verslag_1_Eisen.pdf) om dubbelzijdig af te drukken.
 - [DIS10_Verslag_1_Eisen_ebook.pdf](Verslag/DIS10_Verslag_1_Eisen_ebook.pdf) om online te bekijken.
+- [DIS10_Nakijkmodel_Verslag_1.pdf](Verslag/DIS10_Nakijkmodel_Verslag_1.pdf)
 
 ### Formuleblad
 
@@ -80,10 +81,11 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 | 7 Lab              | Pingpong-regelaar     |                                                  | [Opdr\_5\_ebook.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_school_ebook.pdf) | [Opdr\_5\_print.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_5_school.pdf)     | [pingpong.zip](Opdrachten/Hardware_Opdrachten/pingpong.zip), [DIS10_Klas_A_PID_specs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_A_PID_specs.pdf) en [DIS10_Klas_B_PID_specs.pdf](Opdrachten/Hardware_Opdrachten/DIS10_Klas_B_PID_specs.pdf)                                                     |
 | 8 Lab              |                       |                                                  |                                                                                                 |                                                                                               |                                                                                                                                                                                                                                                                                                     |
 
-### Verslag eisen
+### Eisen en nakijkmodel verslag
 
 - [DIS10_Verslag_2_Eisen.pdf](Verslag/DIS10_Verslag_2_Eisen.pdf) om dubbelzijdig af te drukken.
 - [DIS10_Verslag_2_Eisen_ebook.pdf](Verslag/DIS10_Verslag_2_Eisen_ebook.pdf) om online te bekijken.
+- [DIS10_Nakijkmodel_Verslag_2.pdf](Verslag/DIS10_Nakijkmodel_Verslag_2.pdf)
 
 ### Extra studiemateriaal
 
