@@ -100,7 +100,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 Het theoretische deel kan herkanst worden door deel te nemen aan het herkansingstentamen in week HT3. Beide praktische delen kunnen herkanst worden door de betreffende herkansingsopdrachten te maken.
 
-## Benodigde software
+### Benodigde software
 
 De herkansingsopdrachten worden thuis uitgevoerd, hierbij maak je gebruik van verschillende programma's. Een installatiehandleiding vind je [hier](install_herk.md).
 
