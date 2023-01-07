@@ -1,8 +1,9 @@
+<!-- LTeX: language=nl -->
 # Software benodigd voor de Hardware opdrachten van DIS10 kwartaal 4 2021-2022
 
-## Matlab
+## MATLAB
 
-We gaan ervan uit dat je Matlab al op je pc hebt geïnstalleerd. Als dit niet het geval is kun je een installatiehandleiding vinden in het Team EAS-ELE_DIS10_2021-2022 onder Bestanden/Lesmateriaal/Matlab_instructies. Let erop dat je de DSP System Toolbox en Fixed-Point Designer van Matlab hebt geïnstalleerd of toevoegt bij de installatie.
+We gaan ervan uit dat je MATLAB al op je pc hebt geïnstalleerd. Als dit niet het geval is kun je een installatiehandleiding vinden in het Team EAS-ELE_DIS10_2021-2022 onder Bestanden/Lesmateriaal/Matlab_instructies. Let erop dat je de DSP System Toolbox en Fixed-Point Designer van MATLAB hebt geïnstalleerd of toevoegt bij de installatie.
 
 ## Soundcard Oscilloscope
 

@@ -1,3 +1,4 @@
+<!-- LTeX: language=nl -->
 # Aantekeningen bij het ontwikkelen van een IIR-filter met behulp van MATLAB's filterDesigner
 
 Deze pagina is bedoeld voor studenten van de cursus DIS10 van de opleiding Elektrotechniek aan de Hogeschool Rotterdam of voor iedereen die IIR-filters wil ontwikkelen met behulp van MATLAB's filterontwerptool. Om de filters te implementeren en te testen, wordt een pc met diverse hulpprogramma's gebruikt. Een beschrijving van hoe je de juiste software installeert, vindt je hier: [Software benodigd voor de Hardware opdrachten van DIS10](install.md). Omdat we het IIR-filter uiteindelijk ook op een microcontroller zonder hardwareondersteuning voor floating-point berekeningen willen kunnen uitvoeren, is ons uiteindelijke doel om het filter te implementeren met fixed-point berekeningen. Het implementeren van een IIR-filter met fixed-point berekeningen bleek moeilijker dan verwacht. Deze pagina beschrijft het gevonden probleem en de bijbehorende oplossing.
@@ -41,7 +42,7 @@ De filtercoëfficiënten kunnen worden geëxporteerd naar een headerbestand met 
 
 Het gegenereerde headerbestand is hier te vinden: [filter1.h](filter1.h).
 
-Wanneer we dit filter implementeren met behulp van `float`variabelen en de frequentieoverdracht meten met behulp van de soundcard oscilloscope, krijgen we het volgende resultaat.
+Wanneer we dit filter implementeren met behulp van `float`-variabelen en de frequentieoverdracht meten met behulp van de soundcard oscilloscope, krijgen we het volgende resultaat.
 
 ![](filter1_out.png)
 
@@ -55,7 +56,7 @@ Overstappen op een fixed-point implementatie van het tweede orde IIR-filter lijk
 
 ![](filter2_design1.png)
 
-Het .fda-bestand dat in MATLAB kan worden geopend, is hier te vinden: [filter2.fda](filter2.fda) . Het gegenereerde headerbestand is hier te vinden: [filter2.h](filter2.h) .
+Het .fda-bestand dat in MATLAB kan worden geopend, is hier te vinden: [filter2.fda](filter2.fda). Het gegenereerde headerbestand is hier te vinden: [filter2.h](filter2.h).
 
 De belangrijkste onderdelen van dit headerbestand worden hieronder weergegeven:
 

@@ -1,3 +1,4 @@
+<!-- LTeX: language=nl -->
 # DIS10 - Digitale Systemen 1
 
 ================= OUD ==================
@@ -16,7 +17,7 @@
 
 ### Hardware opdrachten kwartaal 4 week 1 t/m 3 @Home
 
-Als je ervoor kiest om de opdrachten in week 1 t/m 3 van kwartaal 4 thuis uit te voeren maak je gebruik van een aantal programma's: Matlab, Qt Creator, Soundcard Oscilloscope en VB-CABLE Virtual Audio Device. Een installatiehandleiding vind je [hier](install.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
+Als je ervoor kiest om de opdrachten in week 1 t/m 3 van kwartaal 4 thuis uit te voeren maak je gebruik van een aantal programma's: MATLAB, Qt Creator, Soundcard Oscilloscope en VB-CABLE Virtual Audio Device. Een installatiehandleiding vind je [hier](install.md). **Zorg dat je deze software vóór de eerste les geïnstalleerd hebt.**
 
 | #   | Titel                 | Om af te drukken                                                                                              | Om online te lezen                                                                                                         | Benodigde bestanden                                                                                                                                                                                        |
 | --- | --------------------- | ------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
