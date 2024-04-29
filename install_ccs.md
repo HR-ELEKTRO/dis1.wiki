@@ -3,7 +3,7 @@
 
 ## MATLAB
 
-We gaan ervan uit dat je MATLAB al op je pc hebt geïnstalleerd. Als dit niet het geval is kun je een installatiehandleiding vinden in het Team EAS-ELE_DIS10_2023-2024 onder Bestanden/Lesmateriaal/Matlab_instructies. 
+We gaan ervan uit dat je MATLAB al op je pc hebt geïnstalleerd. Als dit niet het geval is kun je een installatiehandleiding vinden in het Team EAS-ELE_DIS10 onder Bestanden/Lesmateriaal/Matlab_instructies. 
 Let erop dat je de DSP System Toolbox en Fixed-Point Designer van MATLAB hebt geïnstalleerd of toevoegt bij de installatie.
 
 ## Code Composer Studio (CCS)
