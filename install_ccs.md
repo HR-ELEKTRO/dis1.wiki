@@ -20,7 +20,7 @@ Deze handleiding beschrijft hoe je CCS installeert op Windows.
 
 2. Pak de zip-file uit in een willekeurig directory.
 
-3. Voer het bestand *CCS12.4.0.00007_win64.zip* uit.
+3. Voer het bestand *CCS12.4.0.00007_win64.exe* uit.
 
 ![](Install_CCS_12_4_01.png)
 
