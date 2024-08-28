@@ -49,8 +49,6 @@ Deze handleiding beschrijft hoe je CCS installeert op Windows.
 
 9.  Klik op *Next*.
 
-![](Install_CCS_12_4_08.png)
-
 ![](Install_CCS_12_4_09.png)
 
 ![](Install_CCS_12_4_10.png)
