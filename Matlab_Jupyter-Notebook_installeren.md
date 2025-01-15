@@ -38,10 +38,12 @@ Je gaat nu de installatie testen met een heel eenvoudig MATLAB Juptyer Notebook.
 4. Kies het menu Tools > Open system shell...
 5. Gebruik het `cd`-commando om naar de map te navigeren waar je het bestand hebt opgeslagen. Bijvoorbeeld `cd c:\dis10`.
 6. Start Jupyter Notebook met het commando `jupyter-notebook`.
-7. Als het goed is wordt nu een pagina in je browser geopend met de bestanden in de map. 
+7. Als het goed is wordt nu een pagina in je browser geopend met de bestanden in de map.
+
 ![](MATLAB_jupyter_01.png)
 
 8. Klik op `test` en vervolgens op het bestand `test.ipynb`. Als het goed is wordt nu een Jupyter Notebook geopend met de eenvoudige MATLAB-code `1+1`.
+
 ![](MATLAB_jupyter_02.png)
 
 9. Klik in de cell met de MATLAB-code en druk op Shift+Enter. Als het goed is wordt na verloop van tijd het antwoord `2` getoond.
