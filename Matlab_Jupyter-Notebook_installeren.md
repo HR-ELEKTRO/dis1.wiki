@@ -43,6 +43,7 @@ Je gaat nu de installatie testen met een heel eenvoudig MATLAB Juptyer Notebook.
 ![](MATLAB_jupyter_01.png)
 
 8. Klik op `test` en vervolgens op het bestand `test.ipynb`. Als het goed is wordt nu een Jupyter Notebook geopend met de eenvoudige MATLAB-code `1+1`.
+9. Selecteer rechtsboven de MATLAB kernel.
 
 ![](MATLAB_jupyter_02.png)
 
