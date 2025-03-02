@@ -16,7 +16,7 @@ Je kunt MATLAB installeren op je eigen computer via je schoolaccount.
 6. Open het gedownloade installatiebestand en volg de installatie-instructies:
    - Log in met je MathWorks-account tijdens de installatie.
    - Kies de pakketten en toolboxes die je wilt installeren. 
-     In deze cursus maken we alleen gebruik van de **DSP System Toolbox** en van **Fixed-Point Designer**.
+     In deze cursus maken we alleen gebruik van de **DSP System Toolbox**, de **Control Systems Toolbox** en van **Fixed-Point Designer**.
 7. Wacht tot de installatie voltooid is.
 
 ## Installeren van Jupyter Notebook en de Jupyter Notebook extensie voor MATLAB
