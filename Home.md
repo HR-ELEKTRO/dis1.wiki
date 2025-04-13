@@ -63,6 +63,8 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 - [DIS10_toets_T3_2022-2023_uitwerkingen.pdf](Toetsen/DIS10_toets_T3_2022-2023_uitwerkingen.pdf)
 - [DIS10_toets_T3_2023-2024.pdf](Toetsen/DIS10_toets_T3_2023-2024.pdf)
 - [DIS10_toets_T3_2023-2024_uitwerkingen.pdf](Toetsen/DIS10_toets_T3_2023-2024_uitwerkingen.pdf)
+- [DIS10_toets_T3_2024-2025.pdf](Toetsen/DIS10_toets_T3_2024-2025.pdf)
+- [DIS10_toets_T3_2024-2025_uitwerkingen.pdf](Toetsen/DIS10_toets_T3_2024-2025_uitwerkingen.pdf)
 
 ### Extra studiemateriaal
 
