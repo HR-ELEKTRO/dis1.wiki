@@ -97,7 +97,7 @@ We gaan de DSP algoritmes implementeren op de CC3220S Launchpad. Hiervoor hebben
 We gaan dit programma gebruiken om de DSP algoritmes die we gaan implementeren op de CC3220S Launchpad te testen.
 Deze software bevat niet alleen een oscilloscoop maar ook een functiegenerator.
 
-Als je ook buiten het lab aan het DIS10 practicum wilt werken, dan kun je deze software downloaden vanaf: [https://www.zeitnitz.eu/scope_en](https://www.zeitnitz.eu/scope_en).
+Als je ook buiten het lab aan het DIS10 practicum wilt werken, dan kun je deze software downloaden vanaf: <!--[https://www.zeitnitz.eu/scope_en](https://www.zeitnitz.eu/scope_en)-->[https://bitbucket.org/HR_ELEKTRO/dis10/downloads/scope_146.exe](https://bitbucket.org/HR_ELEKTRO/dis10/downloads/scope_146.exe).
 De installatie wijst zichzelf.
 
 Een handleiding voor het opnemen van de frequentierespons van een filter m.b.v. dit programma op een school-pc en een functiegenerator in het lab vind je hier: [Meten_frequentierespons_filter.pdf](Opdrachten/Hardware_Opdrachten/Meten_frequentierespons_filter.pdf).
