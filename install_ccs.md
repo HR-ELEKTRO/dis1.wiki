@@ -22,46 +22,46 @@ Deze handleiding beschrijft hoe je CCS installeert op Windows.
 
 3. Voer het bestand *CCS12.4.0.00007_win64.exe* uit.
 
-![](https://bitbucket.org/HR_ELEKTRO/dis10/wiki/Install_CCS_12_4_01.png)
+![](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Install_CCS_12_4_01.png)
 
 4. Klik op *Next*, accepteer de licentie en klik vervolgens op *Next*.
 
-![](Install_CCS_12_4_02.png)
+![](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Install_CCS_12_4_02.png)
 
 5. Er worden enkele checks uitgevoerd.
    Volg eventuele aanwijzingen op en klik vervolgens op *Next*.
 
-![](Install_CCS_12_4_04.png)
+![](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Install_CCS_12_4_04.png)
 
 6. Accepteer het voorgestelde installatiedirectory door op *Next* te klikken.
    Wij adviseren je om het default door CCS gekozen directory te gebruiken.
    Let er, als je zelf een installatiedirectory opgeeft, op dat er **geen spaties** in de padnaam mogen voorkomen!
 
-![](Install_CCS_12_4_05.png)
+![](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Install_CCS_12_4_05.png)
 
 7. Kies voor een *Custom Installation* door op *Next* te klikken.
 
-![](Install_CCS_12_4_06.png)
+![](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Install_CCS_12_4_06.png)
 
 8. Vink ***alleen*** *MSP430 ultra-low power MCUs* en *SimpleLink™ Wi-Fi® CC32xx Wireless MCUs* aan:
 
-![](Install_CCS_12_4_07.png)
+![](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Install_CCS_12_4_07.png)
 
 9.  Klik op *Next*.
 
-![](Install_CCS_12_4_09.png)
+![](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Install_CCS_12_4_09.png)
 
-![](Install_CCS_12_4_10.png)
+![](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Install_CCS_12_4_10.png)
 
-![](Install_CCS_12_4_11.png)
+![](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Install_CCS_12_4_11.png)
 
 10. Klik nog een aantal keer op *Next* en uiteindelijk op *Finish* om de installatie af te ronden.
 
-![](Install_CCS_12_4_13.png)
+![](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Install_CCS_12_4_13.png)
 
 Start je pc opnieuw op, als daarom gevraagd is.
 
-![](Install_CCS_12_4_12.png)
+![](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Install_CCS_12_4_12.png)
 
 Als je CCS opstart moet je een zogenoemde workspace kiezen.
 Let er op dat er **geen spaties** in de padnaam van de workspace mogen voorkomen! 
@@ -74,21 +74,21 @@ We gaan de DSP algoritmes implementeren op de CC3220S Launchpad. Hiervoor hebben
 
 2. Voer het bestand *simplelink_cc32xx_sdk_6_10_00_05.exe* uit.
 
-![](Install_SDK_6_10_01.png)
+![](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Install_SDK_6_10_01.png)
 
 3. Klik op *Next*, accepteer de licentie en klik vervolgens op *Next*.
 
-![](Install_SDK_6_10_02.png)
+![](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Install_SDK_6_10_02.png)
 
 4. Accepteer het voorgestelde installatiedirectory door op *Next* te klikken.
    Wij adviseren je om het default door CCS gekozen directory te gebruiken.
    Let er, als je zelf een installatiedirectory opgeeft, op dat er **geen spaties** in de padnaam mogen voorkomen!
 
-![](Install_SDK_6_10_03.png)
+![](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Install_SDK_6_10_03.png)
 
 5. Klik nog een keer op *Next* en uiteindelijk op *Finish* om de installatie af te ronden.
 
-![](Install_SDK_6_10_04.png)
+![](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Install_SDK_6_10_04.png)
 
 ![](Install_SDK_6_10_05.png)
 
