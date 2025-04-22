@@ -22,7 +22,7 @@ Deze handleiding beschrijft hoe je CCS installeert op Windows.
 
 3. Voer het bestand *CCS12.4.0.00007_win64.exe* uit.
 
-![](Install_CCS_12_4_01.png)
+![](https://bitbucket.org/HR_ELEKTRO/dis10/wiki/Install_CCS_12_4_01.png)
 
 4. Klik op *Next*, accepteer de licentie en klik vervolgens op *Next*.
 
