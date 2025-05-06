@@ -94,7 +94,7 @@ We gaan de DSP algoritmes implementeren op de CC3220S Launchpad. Hiervoor hebben
 
 ## Soundcard Oscilloscope
 
-We gaan dit programma gebruiken om de DSP algoritmes die we gaan implementeren op de CC3220S Launchpad te testen.
+Je kunt dit programma gebruiken om de DSP algoritmes die we gaan implementeren op de CC3220S Launchpad te testen.
 Deze software bevat niet alleen een oscilloscoop maar ook een functiegenerator.
 
 Als je ook buiten het lab aan het DIS10 practicum wilt werken, dan kun je deze software downloaden vanaf: <!--[https://www.zeitnitz.eu/scope_en](https://www.zeitnitz.eu/scope_en)-->[https://bitbucket.org/HR_ELEKTRO/dis10/downloads/scope_146.exe](https://bitbucket.org/HR_ELEKTRO/dis10/downloads/scope_146.exe).
