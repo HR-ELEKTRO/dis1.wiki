@@ -100,9 +100,9 @@ Deze software bevat niet alleen een oscilloscoop maar ook een functiegenerator.
 Als je ook buiten het lab aan het DIS10 practicum wilt werken, dan kun je deze software downloaden vanaf: <!--[https://www.zeitnitz.eu/scope_en](https://www.zeitnitz.eu/scope_en)-->[https://bitbucket.org/HR_ELEKTRO/dis10/downloads/scope_146.exe](https://bitbucket.org/HR_ELEKTRO/dis10/downloads/scope_146.exe).
 De installatie wijst zichzelf.
 
-Een handleiding voor het opnemen van de frequentierespons van een filter m.b.v. dit programma op een school-pc en een functiegenerator in het lab vind je hier: [Meten_frequentierespons_filter.pdf](Opdrachten/Hardware_Opdrachten/Meten_frequentierespons_filter.pdf).
+Een handleiding voor het opnemen van de frequentierespons van een filter m.b.v. dit programma op een school-pc en een functiegenerator in het lab vind je hier: [Meten_frequentierespons_filter.pdf](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Opdrachten/Hardware_Opdrachten/Meten_frequentierespons_filter.pdf).
 
 ## Qt Creator
 
-We gebruiken bij [opdracht 4](https://bitbucket.org/HR_ELEKTRO/dis10/wiki/Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_thuis_ebook.pdf) in (week 4.6) Qt Creator om een PID-regelaar in C op de pc te ontwikkelen.
+We gebruiken bij [opdracht 4](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_thuis_ebook.pdf) in (week 4.6) Qt Creator om een PID-regelaar in C op de pc te ontwikkelen.
 De installatiehandleiding vind je [hier](install_qt.md).

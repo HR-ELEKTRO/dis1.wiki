@@ -13,7 +13,7 @@ Je kunt deze software downloaden vanaf: [https://www.zeitnitz.eu/scope_en](https
 
 ## Qt Creator
 
-We gebruiken deze herkansing andere componenten Qt Creator dan de versie die bij [opdracht 4](https://bitbucket.org/HR_ELEKTRO/dis10/wiki/Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_thuis_ebook.pdf) in (week 6) van het practicum gebruikt is. **We adviseren je om deze versie te verwijderen!**
+We gebruiken deze herkansing andere componenten Qt Creator dan de versie die bij [opdracht 4](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_thuis_ebook.pdf) in (week 6) van het practicum gebruikt is. **We adviseren je om deze versie te verwijderen!**
 
 We gebruiken bij deze herkansing Qt Creator om audiofilters een PID-regelaar in C op de pc te ontwikkelen. We gebruiken de open source variant. De online installer kun je downloaden van: [https://www.qt.io/download-qt-installer](https://www.qt.io/download-qt-installer).
 
