@@ -65,6 +65,8 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 - [DIS10_toets_T3_2023-2024_uitwerkingen.pdf](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Toetsen/DIS10_toets_T3_2023-2024_uitwerkingen.pdf)
 - [DIS10_toets_T3_2024-2025.pdf](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Toetsen/DIS10_toets_T3_2024-2025.pdf)
 - [DIS10_toets_T3_2024-2025_uitwerkingen.pdf](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Toetsen/DIS10_toets_T3_2024-2025_uitwerkingen.pdf)
+- [DIS10_toets_T3_2025-2026.pdf](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Toetsen/DIS10_toets_T3_2025-2026.pdf)
+- [DIS10_toets_T3_2025-2026_uitwerkingen.pdf](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Toetsen/DIS10_toets_T3_2025-2026_uitwerkingen.pdf)
 
 ### Extra studiemateriaal
 
