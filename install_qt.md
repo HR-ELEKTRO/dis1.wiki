@@ -27,11 +27,11 @@ Geef aan of je gebruiksstatistieken wilt versturen naar Qt. Klik op Next.
 
 Geef aan dat je de Open Source variant wil gebruiken en klik op Next. 
 
-Selecteer de Custom installation:
+Selecteer de Custom installation voor **Qt 6.X.X**:
 
 ![](Qt04.png)
 
-Klik op Next. Selecteer onder **Qt 6.X.X** **MinGW X.X.X 64-bit** en selecteer bij **Additional Libraries** **Qt Charts**:
+Klik op Next. Selecteer onder **de laatste versie van Qt 6.X.X** **MinGW X.X.X 64-bit** en selecteer bij **Additional Libraries** **Qt Charts**:
 
 ![](Qt05.png)
 
