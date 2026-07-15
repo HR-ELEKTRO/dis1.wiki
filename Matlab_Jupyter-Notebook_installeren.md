@@ -32,7 +32,7 @@ Om Jupyter Notebook en de Jupyter Notebook extensie voor MATLAB te installeren, 
 ## Test de installatie
 Je gaat nu de installatie testen met een heel eenvoudig MATLAB Juptyer Notebook.
 
-1. Download het bestand [test.zip](https://bitbucket.org/HR_ELEKTRO/dis10/wiki/Opdrachten/Matlab_Jupyter_Notebooks/test.zip).
+1. Download het bestand [test.zip](https://github.com/HR-ELEKTRO/dis1/wiki/Opdrachten/Matlab_Jupyter_Notebooks/test.zip).
 2. Pak het bestand uit en onthoud waar je het hebt opgeslagen.
 3. Open Thonny.
 4. Kies het menu Tools > Open system shell...

@@ -9,11 +9,11 @@ We gaan ervan uit dat je MATLAB al op je pc hebt geïnstalleerd. Als dit niet he
 
 We gaan dit programma gebruiken om de DSP-algoritmen die we gaan implementeren op de pc te testen. Deze software bevat niet alleen een oscilloscoop maar ook een functiegenerator.
 
-Je kunt deze software downloaden vanaf: [https://www.zeitnitz.eu/scope_en](https://www.zeitnitz.eu/scope_en). De installatie wijst zichzelf.
+Je kunt deze software hier downloaden: [https://bitbucket.org/HR_ELEKTRO/dis10/downloads/scope_146.exe](https://bitbucket.org/HR_ELEKTRO/dis10/downloads/scope_146.exe). De installatie wijst zichzelf.
 
 ## Qt Creator
 
-We gebruiken deze herkansing andere componenten Qt Creator dan de versie die bij [opdracht 4](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_thuis_ebook.pdf) in (week 6) van het practicum gebruikt is. **We adviseren je om deze versie te verwijderen!**
+We gebruiken deze herkansing andere componenten Qt Creator dan de versie die bij [opdracht 4](https://github.com/HR-ELEKTRO/dis1/wiki/Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_thuis_ebook.pdf) in (week 6) van het practicum gebruikt is. **We adviseren je om deze versie te verwijderen!**
 
 We gebruiken bij deze herkansing Qt Creator om audiofilters een PID-regelaar in C op de pc te ontwikkelen. We gebruiken de open source variant. De online installer kun je downloaden van: [https://www.qt.io/download-qt-installer](https://www.qt.io/download-qt-installer).
 
@@ -39,11 +39,11 @@ Geef aan of je gebruiksstatistieken wilt versturen naar Qt. Klik op Next.
 
 Geef aan dat je de Open Source variant wil gebruiken en klik op Next. 
 
-Selecteer de Custom installation:
+Selecteer de Custom installation voor **Qt 6.X.X**:
 
 ![](Qt04.png)
 
-Klik op Next. Selecteer onder **Qt 6.X.X**: **MinGW X.X.X 64-bit** en selecteer bij **Additional Libraries** **Qt Charts** en **Qt Multimedia**:
+Klik op Next. Selecteer onder **de laatste versie van Qt 6.X.X**: **MinGW X.X.X 64-bit** en selecteer bij **Additional Libraries** **Qt Charts** en **Qt Multimedia**:
 
 ![](Qt05_herk.png)
 

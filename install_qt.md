@@ -3,7 +3,7 @@
 
 ## Qt Creator
 
-We gebruiken bij [opdracht 4](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_thuis_ebook.pdf) in (week 4.6) Qt Creator om een PID-regelaar in C op de pc te ontwikkelen. We gebruiken de open source variant. De online installer kun je downloaden van: [https://www.qt.io/download-qt-installer](https://www.qt.io/download-qt-installer).
+We gebruiken bij [opdracht 4](https://github.com/HR-ELEKTRO/dis1/wiki/Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_thuis_ebook.pdf) in (week 4.6) Qt Creator om een PID-regelaar in C op de pc te ontwikkelen. We gebruiken de open source variant. De online installer kun je downloaden van: [https://www.qt.io/download-qt-installer](https://www.qt.io/download-qt-installer).
 
 Sla het bestand qt-online-installer-windows-x64-X.X.X.exe op. Run dit bestand om de installatie te starten. 
 
