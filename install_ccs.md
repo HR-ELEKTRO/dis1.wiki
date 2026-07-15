@@ -105,4 +105,4 @@ Een handleiding voor het opnemen van de frequentierespons van een filter m.b.v. 
 ## Qt Creator
 
 We gebruiken bij [opdracht 4](https://bytebucket.org/HR_ELEKTRO/dis10/wiki/Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_thuis_ebook.pdf) in (week 4.6) Qt Creator om een PID-regelaar in C op de pc te ontwikkelen.
-De installatiehandleiding vind je [hier](install_qt.md).
+De installatiehandleiding vind je [hier](install_qt).
