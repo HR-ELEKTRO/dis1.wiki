@@ -1,7 +1,7 @@
 <!-- LTeX: language=nl -->
 ## Foutjes in het boek *Inleiding Digitale Signaalbewerking*
 
-Op deze pagina vind je een lijst van foutjes die gevonden zijn in het boek dat gebuikt wordt in de lessen DIS10. 
+Op deze pagina vind je een lijst van foutjes die gevonden zijn in het boek dat gebuikt wordt in de lessen DIS1.
 
 P.A.Lynn *Inleiding Digitale Signaalbewerking.* 2de editie. Thieme Meulenhoff BV, 2004. ISBN:9-789055-744480.
 

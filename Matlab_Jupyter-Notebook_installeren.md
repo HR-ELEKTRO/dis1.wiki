@@ -36,7 +36,7 @@ Je gaat nu de installatie testen met een heel eenvoudig MATLAB Juptyer Notebook.
 2. Pak het bestand uit en onthoud waar je het hebt opgeslagen.
 3. Open Thonny.
 4. Kies het menu Tools > Open system shell...
-5. Gebruik het `cd`-commando om naar de map te navigeren waar je het bestand hebt opgeslagen. Bijvoorbeeld `cd c:\dis10`.
+5. Gebruik het `cd`-commando om naar de map te navigeren waar je het bestand hebt opgeslagen. Bijvoorbeeld `cd c:\dis1`.
 6. Start Jupyter Notebook met het commando `jupyter-notebook`.
 7. Als het goed is wordt nu een pagina in je browser geopend met de bestanden in de map.
 

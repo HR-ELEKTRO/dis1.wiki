@@ -1,9 +1,9 @@
 <!-- LTeX: language=nl -->
-# Software benodigd voor de Hardware opdrachten van DIS10 kwartaal 4
+# Software benodigd voor de Hardware opdrachten van DIS1 kwartaal 4
 
 ## MATLAB
 
-We gaan ervan uit dat je MATLAB al op je pc hebt geïnstalleerd. Als dit niet het geval is kun je een installatiehandleiding vinden in het Team EAS-ELE_DIS10 onder Bestanden/Lesmateriaal/Matlab_instructies. 
+We gaan ervan uit dat je MATLAB al op je pc hebt geïnstalleerd. Als dit niet het geval is kun je een installatiehandleiding vinden in het Team EAS-ELE_DIS1 onder Bestanden/Lesmateriaal/Matlab_instructies.
 Let erop dat je de DSP System Toolbox en Fixed-Point Designer van MATLAB hebt geïnstalleerd of toevoegt bij de installatie.
 
 ## Code Composer Studio (CCS)
@@ -70,7 +70,7 @@ Let er op dat er **geen spaties** in de padnaam van de workspace mogen voorkomen
 
 We gaan de DSP algoritmes implementeren op de CC3220S Launchpad. Hiervoor hebben we de SimpleLink CC32XX *Software Development Kit* (SDK) nodig **versie 6.10**.
 
-1. Download versie 6.10 van de SimpleLink CC32XX SDK van [https://bitbucket.org/HR_ELEKTRO/dis10/downloads/simplelink_cc32xx_sdk_6_10_00_05.exe](https://bitbucket.org/HR_ELEKTRO/dis10/downloads/simplelink_cc32xx_sdk_6_10_00_05.exe).
+1. Download versie 6.10 van de SimpleLink CC32XX SDK van [https://bitbucket.org/HR_ELEKTRO/dis1/downloads/simplelink_cc32xx_sdk_6_10_00_05.exe](https://bitbucket.org/HR_ELEKTRO/dis1/downloads/simplelink_cc32xx_sdk_6_10_00_05.exe).
 
 2. Voer het bestand *simplelink_cc32xx_sdk_6_10_00_05.exe* uit.
 
@@ -97,12 +97,12 @@ We gaan de DSP algoritmes implementeren op de CC3220S Launchpad. Hiervoor hebben
 Je kunt dit programma gebruiken om de DSP algoritmes die we gaan implementeren op de CC3220S Launchpad te testen.
 Deze software bevat niet alleen een oscilloscoop maar ook een functiegenerator.
 
-Als je ook buiten het lab aan het DIS10 practicum wilt werken, dan kun je deze software downloaden vanaf: <!--[https://www.zeitnitz.eu/scope_en](https://www.zeitnitz.eu/scope_en)-->[https://bitbucket.org/HR_ELEKTRO/dis10/downloads/scope_146.exe](https://bitbucket.org/HR_ELEKTRO/dis10/downloads/scope_146.exe).
+Als je ook buiten het lab aan het DIS1 practicum wilt werken, dan kun je deze software downloaden vanaf: <!--[https://www.zeitnitz.eu/scope_en](https://www.zeitnitz.eu/scope_en)-->[https://bitbucket.org/HR_ELEKTRO/dis1/downloads/scope_146.exe](https://bitbucket.org/HR_ELEKTRO/dis1/downloads/scope_146.exe).
 De installatie wijst zichzelf.
 
 Een handleiding voor het opnemen van de frequentierespons van een filter m.b.v. dit programma op een school-pc en een functiegenerator in het lab vind je hier: [Meten_frequentierespons_filter.pdf](https://github.com/HR-ELEKTRO/dis1/wiki/Opdrachten/Hardware_Opdrachten/Meten_frequentierespons_filter.pdf).
 
 ## Qt Creator
 
-We gebruiken bij [opdracht 4](https://github.com/HR-ELEKTRO/dis1/wiki/Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_4_thuis_ebook.pdf) in (week 4.6) Qt Creator om een PID-regelaar in C op de pc te ontwikkelen.
+We gebruiken bij [opdracht 4](https://github.com/HR-ELEKTRO/dis1/wiki/Opdrachten/Hardware_Opdrachten/DIS1_Hardware_Opdracht_4_thuis_ebook.pdf) in (week 4.6) Qt Creator om een PID-regelaar in C op de pc te ontwikkelen.
 De installatiehandleiding vind je [hier](install_qt).
