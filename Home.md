@@ -1,5 +1,5 @@
 <!-- LTeX: language=nl -->
-# DIS1 - Digitale Systemen 1
+# DIS1 - Digitale Systemen
 
 Deze repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om studiemateriaal voor de cursus "DIS1 - Digitale Systemen" te verspreiden.
 
@@ -9,8 +9,8 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 ## Cursushandleiding
 
-- [Cursushandleiding\_DIS1\_ebook.pdf](Cursushandleiding/Cursushandleiding_DIS1_ebook.pdf) om online te bekijken.
-- [Cursushandleiding\_DIS1.pdf](Cursushandleiding/Cursushandleiding_DIS1.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding\_DIS11\_ebook.pdf](Cursushandleiding/Cursushandleiding_DIS11_ebook.pdf) om online te bekijken.
+- [Cursushandleiding\_DIS11.pdf](Cursushandleiding/Cursushandleiding_DIS11.pdf) om dubbelzijdig af te drukken.
 
 ## Voor je begint: pas je browserinstellingen aan!
 
