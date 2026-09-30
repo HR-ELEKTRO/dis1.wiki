@@ -124,17 +124,17 @@ Het theoretische deel kan herkanst worden door deel te nemen aan het herkansings
 
 De herkansingsopdrachten worden thuis uitgevoerd, hierbij maak je gebruik van verschillende programma's. Een installatiehandleiding vind je [hier](install_herk).
 
-### Herkansingsopdrachten
+### Herkansingsopdracht
 
-| #   | Titel                               | Om online te lezen                                                              | Om af te drukken                                                   | Benodigde bestanden                                                                                                                                                                                                                                                             |
-| --- | ----------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1   | Notch FIR-filter en echo IIR-filter | [Opdracht\_H1\_ebook.pdf](Opdrachten/Hardware_Opdrachten/Opdracht_H1_ebook.pdf) | [Opdracht\_H1.pdf](Opdrachten/Hardware_Opdrachten/Opdracht_H1.pdf) | [dsp_assign.p](Opdrachten/Matlab_Herkansing_Opdrachten/dsp_assign.p) [addfade.p](Opdrachten/Matlab_Herkansing_Opdrachten/addfade.p) [calcparam.p](Opdrachten/Matlab_Herkansing_Opdrachten/calcparam.p) [inputsound.mat](Opdrachten/Matlab_Herkansing_Opdrachten/inputsound.mat) |
-| 2   | filters                             | [Opdracht\_H2\_ebook.pdf](Opdrachten/Hardware_Opdrachten/Opdracht_H2_ebook.pdf) | [Opdracht\_H2.pdf](Opdrachten/Hardware_Opdrachten/Opdracht_H2.pdf) |                                                                                                                                                                                                                                                                                 |
-|     | regelaar                            | [Opdracht\_H3\_ebook.pdf](Opdrachten/Hardware_Opdrachten/Opdracht_H3_ebook.pdf) | [Opdracht\_H3.pdf](Opdrachten/Hardware_Opdrachten/Opdracht_H3.pdf) | [Drukvat.zip](Opdrachten/Hardware_Opdrachten/Drukvat.zip)                                                                                                                                                                                                                       |
+De herkansingsopdracht voor kwartaal 4 bestaat uit twee delen.
+
+| #   | Titel    | Om online te lezen                                                              | Om af te drukken                                                   | Benodigde bestanden                                       |
+| --- | -------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------ | --------------------------------------------------------- |
+| 1   | filters  | [Opdracht\_H1\_ebook.pdf](Opdrachten/Hardware_Opdrachten/Opdracht_H1_ebook.pdf) | [Opdracht\_H1.pdf](Opdrachten/Hardware_Opdrachten/Opdracht_H2.pdf) |                                                           |
+| 2   | regelaar | [Opdracht\_H2\_ebook.pdf](Opdrachten/Hardware_Opdrachten/Opdracht_H1_ebook.pdf) | [Opdracht\_H2.pdf](Opdrachten/Hardware_Opdrachten/Opdracht_H3.pdf) | [Drukvat.zip](Opdrachten/Hardware_Opdrachten/Drukvat.zip) |
+|     |          |                                                                                 |                                                                    |                                                           |
 
 ### Verslag herkansing eisen
 
-- [DIS1\_Verslag\_1\_Herk\_Eisen\_ebook.pdf](Verslag/DIS1_Verslag_1_Herk_Eisen_ebook.pdf) om online te bekijken.
-- [DIS1\_Verslag\_1\_Herk\_Eisen.pdf](Verslag/DIS1_Verslag_1_Herk_Eisen.pdf) om dubbelzijdig af te drukken.
-- [DIS1\_Verslag\_2\_Herk\_Eisen\_ebook.pdf](Verslag/DIS1_Verslag_2_Herk_Eisen_ebook.pdf) om online te bekijken.
-- [DIS1\_Verslag\_2\_Herk\_Eisen.pdf](Verslag/DIS1_Verslag_2_Herk_Eisen.pdf) om dubbelzijdig af te drukken.
+- [DIS1\_Verslag\_Herk\_Eisen\_ebook.pdf](Verslag/DIS1_Verslag_Herk_Eisen_ebook.pdf) om online te bekijken.
+- [DIS1\_Verslag\_Herk\_Eisen.pdf](Verslag/DIS1_Verslag_Herk_Eisen.pdf) om dubbelzijdig af te drukken.
